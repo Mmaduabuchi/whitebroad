@@ -4,8 +4,7 @@
     <section class="text-white relative top-10 md:hidden border border-[#1E5186] shadow-2xl mx-2 rounded-2xl p-2">
       <section class="flex justify-between items-center w-full">
         <div>
-          {{-- <img src="{{asset('../asserts/mobileLogo.svg')}}" alt="" /> --}}
-          <img src="{{asset('../asserts/mobileLogo.png')}}" alt="" />
+          <img src="{{asset('../asserts/mobileLogo.png')}}" alt="" class="w-20 h-20" />
         </div>
         <div id="openSidebarBtn">
           <img src="{{asset('../asserts/menu-icon.svg')}}" alt="" />
@@ -123,9 +122,9 @@
     </div>
   </section>
 
-  <section class="hidden md:flex items-center justify-center p-8 min-h-screen relative top-[-30vh] right-0 left-0 mx-auto">
+  {{-- <section class="hidden md:flex items-center justify-center p-8 min-h-screen relative top-[-30vh] right-0 left-0 mx-auto">
     <img src="{{asset('../asserts/homepage/home_sub_two.png')}}" alt="" class="w-[70vw] h-auto" />
-  </section>
+  </section> --}}
 </header>
 
 <script>

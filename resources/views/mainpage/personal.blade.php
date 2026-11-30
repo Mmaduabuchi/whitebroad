@@ -154,7 +154,7 @@
       <section class="text-white relative top-10 md:hidden border border-[#1E5186] shadow-2xl mx-2 rounded-2xl p-2">
         <section class="flex justify-between items-center w-full">
           <div>
-            <img src="../asserts/mobileLogo.svg" alt="" />
+            <img src="../asserts/mobileLogo.png" alt="" class="w-20 h-20"/>
           </div>
           <div id="openSidebarBtn">
             <img src="../asserts/menu-icon.svg" alt="" />

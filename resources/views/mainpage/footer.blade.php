@@ -18,7 +18,7 @@
             <input type="email" placeholder="{{ __('Enter your email') }}" class="flex-1 px-4 py-2 outline-none text-sm" />
             <span class="p-1 rounded-full bg-white">
               <button type="submit"
-                class="flex items-center gap-2 bg-gray-900 rounded-full text-white px-5 py-2 text-sm font-medium hover:bg-gray-800 transition">
+                class="flex items-center gap-2 bg-[#0888b3] rounded-full text-white px-5 py-2 text-sm font-medium hover:bg-gray-800 transition">
                 {{ __('Subscribe') }}
                 <span>
                   <img src="{{asset('../asserts/homepage/arrow-up.svg')}}" alt="" width="20px" />
