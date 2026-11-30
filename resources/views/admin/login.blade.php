@@ -4,9 +4,9 @@
     <meta charset="utf-8">
     <meta http-equiv="Content-Language" content="en">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-    <title>Flovide Admin Login</title>
+    <title>Rassurexchange Admin Login</title>
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, shrink-to-fit=no" />
-    <meta name="description" content="Flovide Admin">
+    <meta name="description" content="Rassurexchange Admin">
 
     <script defer src="{{asset('admin/assets/scripts/vendors.46b0e993b2652496c5e9.js')}}"></script>
     <script defer src="{{asset('admin/assets/scripts/main.46b0e993b2652496c5e9.js')}}"></script>
