@@ -186,15 +186,7 @@
             <a href="{{route('contactUs')}}" class="block px-4 py-2 text-white hover:bg-[#1E5186]">
               {{ __('Contact Us') }}
             </a>
-            {{-- 
-            <button
-              class="text-center w-full px-4 py-2 text-white font-semibold hover:bg-[#3B82F6] border border-[#3380C4] p-4 rounded-full">
-              <a href="{{ route('login') }}" class=""> {{ __('Login') }} </a>
-            </button>
-
-            <button class="text-center w-full px-4 py-2 text-white font-semibold bg-[#1E5186] hover:bg-[#3B82F6] border border-[#3380C4] p-4 rounded-full">
-              <a href="{{ route('register.saveStepData') }}" class=""> {{ __('Get Started') }} </a>
-            </button> --}}
+            
 
             @php
               $flags = [
@@ -348,10 +340,6 @@
                   </div>
               </div>
           </div>
-          <!-- Second card -->
-          {{-- <div class="relative rounded-3xl overflow-hidden max-w-[320px] mx-auto md:mx-0 hidden md:inline-block">
-            <img src="../asserts/image 2 (1).png" alt="" />
-          </div> --}}
           <div class="relative rounded-3xl overflow-hidden max-w-[360px] w-full mx-auto md:mx-0 block md:inline-block">
             <img src="../asserts/image 2 (1).png" alt="" class="w-full h-auto" />
           </div>
@@ -363,58 +351,8 @@
 
         <div class="mt-16 flex flex-col md:flex-row md:justify-between items-center gap-6 md:gap-0 mx-auto">
           <div class="flex items-center gap-10">
-            {{-- <img alt="OhentPay company logo white on transparent background" class="h-30 w-30" height="40"
-              src="../asserts/Personal/company1.png" /> --}}
-            {{-- <img alt="Sound wave style company logo white on transparent background" class="h-30 w-30" height="40"
-              src="../asserts/Personal/company2.png" />
-            <img alt="CentaDesk company logo white on transparent background" class="w-28" height="40"
-              src="../asserts/Personal/company3.png" /> --}}
-            <!-- <img alt="EW company logo white on transparent background" class="h-30 w-30" height="40"
-              src="../asserts/Personal/company4.png" /> -->
+            
           </div>
-          {{-- <div class="flex items-center gap-2">
-            <div class="flex -space-x-3">
-              <div class="w-10 h-10 rounded-full bg-[#7ea9d9] border-2 border-[#11263b]"></div>
-              <div class="w-10 h-10 rounded-full bg-[#7ea9d9] border-2 border-[#11263b]"></div>
-              <div class="w-10 h-10 rounded-full bg-[#7ea9d9] border-2 border-[#11263b]"></div>
-            </div>
-            <div class="flex items-center gap-1">
-              <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewbox="0 0 20 20"
-                xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.974a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.388 2.462a1 1 0 00-.364 1.118l1.287 3.974c.3.922-.755 1.688-1.54 1.118l-3.388-2.462a1 1 0 00-1.175 0l-3.388 2.462c-.784.57-1.838-.196-1.539-1.118l1.287-3.974a1 1 0 00-.364-1.118L2.045 9.4c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69l1.286-3.974z">
-                </path>
-              </svg>
-              <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewbox="0 0 20 20"
-                xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.974a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.388 2.462a1 1 0 00-.364 1.118l1.287 3.974c.3.922-.755 1.688-1.54 1.118l-3.388-2.462a1 1 0 00-1.175 0l-3.388 2.462c-.784.57-1.838-.196-1.539-1.118l1.287-3.974a1 1 0 00-.364-1.118L2.045 9.4c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69l1.286-3.974z">
-                </path>
-              </svg>
-              <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewbox="0 0 20 20"
-                xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.974a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.388 2.462a1 1 0 00-.364 1.118l1.287 3.974c.3.922-.755 1.688-1.54 1.118l-3.388-2.462a1 1 0 00-1.175 0l-3.388 2.462c-.784.57-1.838-.196-1.539-1.118l1.287-3.974a1 1 0 00-.364-1.118L2.045 9.4c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69l1.286-3.974z">
-                </path>
-              </svg>
-              <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewbox="0 0 20 20"
-                xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.974a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.388 2.462a1 1 0 00-.364 1.118l1.287 3.974c.3.922-.755 1.688-1.54 1.118l-3.388-2.462a1 1 0 00-1.175 0l-3.388 2.462c-.784.57-1.838-.196-1.539-1.118l1.287-3.974a1 1 0 00-.364-1.118L2.045 9.4c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69l1.286-3.974z">
-                </path>
-              </svg>
-              <svg class="w-5 h-5 text-yellow-400/90" fill="currentColor" viewbox="0 0 20 20"
-                xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.974a1 1 0 00.95.69h4.18c.969 0 1.371 1.24.588 1.81l-3.388 2.462a1 1 0 00-.364 1.118l1.287 3.974c.3.922-.755 1.688-1.54 1.118l-3.388-2.462a1 1 0 00-1.175 0l-3.388 2.462c-.784.57-1.838-.196-1.539-1.118l1.287-3.974a1 1 0 00-.364-1.118L2.045 9.4c-.783-.57-.38-1.81.588-1.81h4.18a1 1 0 00.95-.69l1.286-3.974z">
-                </path>
-              </svg>
-              <span class="text-white text-xs font-normal ml-2"> 4.9 </span>
-            </div>
-            <p class="text-white text-xs font-normal ml-4">
-              from 500+ reviews
-            </p>
-          </div> --}}
         </div>
       </div>
     </section>
@@ -437,20 +375,6 @@
             receive money at lower costs across 190+ countries in over 40
             currencies.
           </p>
-          {{-- <div class="flex space-x-10 justify-between items-center md:space-x-20 text-gray-800">
-            <div>
-              <p class="text-2xl font-bold">$20B</p>
-              <p class="text-sm mt-1">Assets managed</p>
-            </div>
-            <div>
-              <p class="text-2xl font-bold">$150k</p>
-              <p class="text-sm mt-1">Loans approved</p>
-            </div>
-            <div>
-              <p class="text-2xl font-bold">15+</p>
-              <p class="text-sm mt-1">Years in business</p>
-            </div>
-          </div> --}}
         </div>
       </div>
     </section>
@@ -583,318 +507,17 @@
             <h1 class="text-3xl md:text-5xl font-medium leading-tight mb-4">
               {{ __('Sending money is free, making it affordable for you to send money both locally and internationally') }}
             </h1>
-            {{-- <h2>Sending money is free, making it affordable for you to send money both locally and internationally.
-            </h2> --}}
             <p class="text-sm font-normal max-w-xl mx-auto">
               {{ __('Rassurexchange offers fee-free transfers for personal users, with transparent exchange rates. Businesses can choose from a range of pricing plans to suit different budgets and transaction needs.') }}
             </p>
           </div>
 
           <div class="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8 max-w-7xl mx-auto">
-            <!-- Basic Plan -->
-            {{-- <div
-              class="rounded-3xl border shadow-2xl border-transparent bg-[#1C3C5E] flex flex-col justify-between">
-              <div class="p-8">
-                <div class="mb-6">
-                  <img src="../asserts/basic_good.svg" alt="Basic Plan Icon" class="w-6 h-6" />
-                </div>
-                <h2 class="text-xl font-semibold mb-3">Basic Plan</h2>
-                <p class="text-sm mb-6 leading-relaxed">
-                  Enjoy unparalleled benefits, including exclusive lifestyle
-                  perks, premium travel experiences, and a meticulously
-                  crafted platinum-plated card.
-                </p>
-                <p class="text-3xl font-semibold mb-6">Free</p>
-                <button
-                  class="inline-flex items-center gap-2 bg-white text-black text-sm font-semibold rounded-full px-5 py-2"
-                  type="button">
-                  {{ __('Download The App Now') }}
-                  <span>
-                    <img src="../asserts/arrow-up-black.svg" alt="" width="20px" />
-                  </span>
-                </button>
-              </div>
-              <div class="border-t border-dashed border-[#2f5a4a] p-8 space-y-3 text-sm text-[#7ea6b7]">
-                <p class="flex items-center gap-3">
-                  <i class="fas fa-check-circle opacity-40"></i> Selling point
-                  1
-                </p>
-                <p class="flex items-center gap-3">
-                  <i class="fas fa-check-circle opacity-40"></i> Selling point
-                  2
-                </p>
-                <p class="flex items-center gap-3">
-                  <i class="fas fa-check-circle opacity-40"></i> Selling point
-                  3
-                </p>
-                <p class="flex items-center gap-3">
-                  <i class="fas fa-check-circle opacity-40"></i> Selling point
-                  4
-                </p>
-              </div>
-            </div> --}}
-
-            <!-- Standard Plan -->
-            {{-- <div
-              class="rounded-3xl shadow-2xl bg-gradient-to-tl from-[#1C3C5E] via-[#1C3C5E] to-[#1f4a3a] flex flex-col justify-between">
-              <div class="p-8">
-                <div class="mb-6">
-                  <img src="../asserts/solar_star-broken.svg" alt="star icon" class="w-6 h-6" />
-                </div>
-                <h2 class="text-xl font-semibold mb-3">Standard Plan</h2>
-                <p class="text-sm mb-6 leading-relaxed">
-                  Whether you're sending money abroad or managing your budget,
-                  our Standard account helps you maximize your money with
-                  ease.
-                </p>
-                <p class="text-3xl font-semibold mb-6">
-                  £3.99<span class="text-base font-normal">/ per month</span>
-                </p>
-                <button
-                  class="inline-flex items-center gap-2 bg-[#7fc02a] text-white text-sm font-semibold rounded-full px-5 py-2"
-                  type="button">
-                  {{ __('Download The App Now') }}
-                  <span>
-                    <img src="../asserts/homepage/arrow-up.svg" alt="" width="20px" />
-                  </span>
-                </button>
-              </div>
-              <div class="border-t border-dashed border-[#2f5a4a] p-8 space-y-3 text-sm text-[#7ea6b7]">
-                <p class="flex items-center gap-3">
-                  <i class="fas fa-check-circle opacity-40"></i> Selling point
-                  1
-                </p>
-                <p class="flex items-center gap-3">
-                  <i class="fas fa-check-circle opacity-40"></i> Selling point
-                  2
-                </p>
-                <p class="flex items-center gap-3">
-                  <i class="fas fa-check-circle opacity-40"></i> Selling point
-                  3
-                </p>
-                <p class="flex items-center gap-3">
-                  <i class="fas fa-check-circle opacity-40"></i> Selling point
-                  4
-                </p>
-              </div>
-            </div> --}}
-
-            <!-- Enterprise Plan -->
-            {{-- <div
-              class="rounded-3xl border shadow-2xl border-transparent bg-[#1C3C5E] flex flex-col justify-between">
-              <div class="p-8">
-                <div class="mb-6">
-                  <img src="../asserts/enterprice_icon.svg" alt="enterprice_icon Icon" class="w-6 h-6" />
-                </div>
-                <h2 class="text-xl font-semibold mb-3">Enterprise Plan</h2>
-                <p class="text-sm mb-6 leading-relaxed">
-                  Get exclusive benefits like priority in-app support and
-                  everyday spending protection—all for less than the cost of a
-                  coffee.
-                </p>
-                <p class="text-3xl font-semibold mb-6">
-                  £9.99<span class="text-base font-normal">/ per month</span>
-                </p>
-                <button
-                  class="inline-flex items-center gap-2 bg-white text-black text-sm font-semibold rounded-full px-5 py-2"
-                  type="button">
-                  {{ __('Download The App Now') }}
-                  <span>
-                    <img src="../asserts/arrow-up-black.svg" alt="" width="20px" />
-                  </span>
-                </button>
-              </div>
-              <div class="border-t border-dashed border-[#2f5a4a] p-8 space-y-3 text-sm text-[#7ea6b7]">
-                <p class="flex items-center gap-3">
-                  <i class="fas fa-check-circle opacity-40"></i> Selling point
-                  1
-                </p>
-                <p class="flex items-center gap-3">
-                  <i class="fas fa-check-circle opacity-40"></i> Selling point
-                  2
-                </p>
-                <p class="flex items-center gap-3">
-                  <i class="fas fa-check-circle opacity-40"></i> Selling point
-                  3
-                </p>
-                <p class="flex items-center gap-3">
-                  <i class="fas fa-check-circle opacity-40"></i> Selling point
-                  4
-                </p>
-              </div>
-            </div> --}}
+           
           </div>
         </div>
       </section>
     </section>
-
-    <!-- plans end-->
-
-    <!-- testimonies -->
-    {{-- <section class="flex w-full justify-center items-center">
-      <section class="bg-white text-gray-900 md:max-w-7xl relative overflow-hidden">
-        <section class="px-4 md:max-w-[90rem] md:mx-auto md:px-6 py-12">
-          <div class="flex flex-col md:flex-row gap-y-4 justify-center w-full md:justify-between items-center mb-10">
-            <h2 class="text-2xl md:text-4xl font-medium leading-tight">
-              {{ __('What Our Clients Say About Us') }}
-            </h2>
-            <a href="{{ env('APP_PLAYSTORE_LINK') }}" target="_blank"
-              class="flex items-center justify-center gap-2 rounded-full border border-gray-800 px-2 py-2 text-sm font-medium hover:bg-gray-100 transition w-[45vw] md:w-[15vw]">
-                {{ __('Download The App Now') }}
-                <span>
-                    <img src="../asserts/arrow-up-black.svg" alt="" width="20px" />
-                </span>
-            </a>
-
-          </div>
-
-          <!-- Slider Container -->
-          <div id="testimonial-slider" class="relative w-full overflow-hidden">
-            <div id="slider-track" class="flex transition-transform duration-500 ease-in-out gap-6">
-              <template id="testimonial-card">
-                <article class="min-w-full md:min-w-[33.3333%] bg-gray-100 rounded-tl-[1.5rem] rounded-tr-[1.5rem] rounded-br-[1.5rem] p-8 gap-y-20 flex flex-col justify-between">
-                  <p class="mb-8 text-base leading-relaxed">
-                    Rassurexchange makes international transfers so easy and affordable. I can send money to my family abroad
-                    without worrying about high fees
-                  </p>
-                  <div class="flex items-center gap-4">
-                    <img alt="User" class="w-16 h-16 rounded-full object-cover" src="../asserts/download (4).jpg" />
-                    <div>
-                      <h3 class="font-semibold text-gray-900 leading-tight">
-                        Chijioke
-                      </h3>
-                      <p class="text-gray-700 text-sm leading-tight">
-                        Nigeria
-                      </p>
-                    </div>
-                  </div>
-                </article>
-
-                <article
-                  class="min-w-full md:min-w-[33.3333%] bg-gray-100 rounded-tl-[1.5rem] rounded-tr-[1.5rem] rounded-br-[1.5rem] p-8 gap-y-20 flex flex-col justify-between">
-                  <p class="mb-8 text-base leading-relaxed">
-                    I love having the options to send money to multiple countries in multi-currency choices in one
-                    place. Managing my business payments in USD and EUR has never been smoother.
-                  </p>
-                  <div class="flex items-center gap-4">
-                    <img alt="User" class="w-16 h-16 rounded-full object-cover" src="../asserts/download (1).jpg" />
-                    <div>
-                      <h3 class="font-semibold text-gray-900 leading-tight">
-                        Sarah
-                      </h3>
-                      <p class="text-gray-700 text-sm leading-tight">
-                        UK
-                      </p>
-                    </div>
-                  </div>
-                </article>
-
-                <article
-                  class="min-w-full md:min-w-[33.3333%] bg-gray-100 rounded-tl-[1.5rem] rounded-tr-[1.5rem] rounded-br-[1.5rem] p-8 gap-y-20 flex flex-col justify-between">
-                  <p class="mb-8 text-base leading-relaxed">
-                    The security and speed are what sold me on Rassurexchange. My transactions always feel safe, and transfers
-                    arrive quickly.
-                  </p>
-                  <div class="flex items-center gap-4">
-                    <img alt="User" class="w-16 h-16 rounded-full object-cover" src="../asserts/download (7).jpg" />
-                    <div>
-                      <h3 class="font-semibold text-gray-900 leading-tight">
-                        Leon
-                      </h3>
-                      <p class="text-gray-700 text-sm leading-tight">
-                        Germany
-                      </p>
-                    </div>
-                  </div>
-                </article>
-
-                <article
-                  class="min-w-full md:min-w-[33.3333%] bg-gray-100 rounded-tl-[1.5rem] rounded-tr-[1.5rem] rounded-br-[1.5rem] p-8 gap-y-20 flex flex-col justify-between">
-                  <p class="mb-8 text-base leading-relaxed">
-                    With Rassurexchange, I can move money around 40+ currencies effortlessly. It’s perfect for someone like me
-                    who travels often
-                  </p>
-                  <div class="flex items-center gap-4">
-                    <img alt="User" class="w-16 h-16 rounded-full object-cover" src="../asserts/download (6).jpg" />
-                    <div>
-                      <h3 class="font-semibold text-gray-900 leading-tight">
-                        Amina
-                      </h3>
-                      <p class="text-gray-700 text-sm leading-tight">
-                        UAE
-                      </p>
-                    </div>
-                  </div>
-                </article>
-
-
-                <article
-                  class="min-w-full md:min-w-[33.3333%] bg-gray-100 rounded-tl-[1.5rem] rounded-tr-[1.5rem] rounded-br-[1.5rem] p-8 gap-y-20 flex flex-col justify-between">
-                  <p class="mb-8 text-base leading-relaxed">
-                    The customer support team is always responsive and helpful. Rassurexchange truly makes me feel like am on
-                    top of the world.
-                  </p>
-                  <div class="flex items-center gap-4">
-                    <img alt="User" class="w-16 h-16 rounded-full object-cover" src="../asserts/download (5).jpg" />
-                    <div>
-                      <h3 class="font-semibold text-gray-900 leading-tight">
-                        Michael
-                      </h3>
-                      <p class="text-gray-700 text-sm leading-tight">
-                        Uganda
-                      </p>
-                    </div>
-                  </div>
-                </article>
-
-              </template>
-            </div>
-          </div>
-
-          <!-- Slider Controls -->
-          <div class="flex justify-center mt-10 gap-4">
-            <button aria-label="Previous" id="prev-btn"
-              class="w-12 h-10 rounded-full border border-gray-800 flex items-center justify-center text-gray-800 hover:bg-gray-100 transition">
-              <i class="fas fa-chevron-left text-sm"></i>
-            </button>
-            <button aria-label="Next" id="next-btn"
-              class="w-12 h-10 rounded-full border border-gray-800 flex items-center justify-center text-gray-800 hover:bg-gray-100 transition">
-              <i class="fas fa-chevron-right text-sm"></i>
-            </button>
-          </div>
-        </section>
-      </section>
-    </section> --}}
-    <!-- testimonies end -->
-
-    <!--  Virtual Card-->
-    {{-- <section class="w-full flex flex-col items-center justify-center">
-      <section class="mx-auto px-6 pt-12 pb-16 text-center space-y-4">
-        <p class="text-gray-400 text-sm font-semibold mb-2">Virtual Card</p>
-        <h1 class="text-4xl font-medium mb-3 text-gray-900">
-          More than a card—it’s your key
-        </h1>
-        <p class="text-[#777777] max-w-xl mx-auto text-sm md:text-base">
-          Access. Identity. Simplicity. With our virtual card, you are able to
-          make seamless transactions, smart connections, and everyday ease.
-          Wherever you go, your key goes with you.
-        </p>
-
-        <button
-          class="inline-flex items-center justify-center border border-gray-400 rounded-full px-4 py-2 text-sm font-semibold text-gray-900 hover:bg-gray-200 w-max mb-4"
-          type="button">
-          Download The App Now
-          <span>
-            <img src="../asserts/arrow-up-black.svg" alt="" width="20px" />
-          </span>
-        </button>
-      </section>
-
-      <section class="max-w-7xl px-4 md:px-10">
-        <img src="../asserts/Personal/virutalCard.svg" alt="" class="" />
-      </section>
-    </section> --}}
-    <!--  Virtual Card end -->
 
     <!-- Our globe countries -->
     <section class="w-full flex flex-col items-center justify-center">
@@ -916,34 +539,29 @@
 
       </section>
 
-      <!-- <section class="max-w-7xl px-10">
-        <img src="../asserts/country.svg" alt="" class="hidden md:inline-block" />
-        <img src="../asserts/world_countries_mobile.svg" alt=" " class="md:hidden" />
-      </section> -->
+        <div class="max-w-7xl mx-auto px-4 py-10">
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-8">
+                @foreach($currencies as $code => $data)
+                    <a href="{{ route('send-money', 'send-money-to-' . $data['country']) }}"
+                    data-currency="{{ $code }}"
+                    data-flag="https://flagcdn.com/w20/{{ $data['countrycode'] }}.png"
+                    class="country-link flex flex-col items-center gap-2 group">
 
-                <div class="max-w-7xl mx-auto px-4 py-10">
-                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-8">
-                        @foreach($currencies as $code => $data)
-                            <a href="{{ route('send-money', 'send-money-to-' . $data['country']) }}"
-                            data-currency="{{ $code }}"
-                            data-flag="https://flagcdn.com/w20/{{ $data['countrycode'] }}.png"
-                            class="country-link flex flex-col items-center gap-2 group">
+                        <img src="https://flagcdn.com/w80/{{ $data['countrycode'] }}.png"
+                            alt="{{ ucfirst($data['country']) }}"
+                            class="w-14 h-14 rounded-full object-cover">
 
-                                <img src="https://flagcdn.com/w80/{{ $data['countrycode'] }}.png"
-                                    alt="{{ ucfirst($data['country']) }}"
-                                    class="w-14 h-14 rounded-full object-cover">
+                        <span class="flex items-center gap-1 bg-white border border-gray-200 rounded-full px-3 py-1 text-sm text-gray-700 group-hover:bg-gray-50">
+                            {{ ucfirst($data['country']) }}
+                            <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path d="M7 17L17 7M7 7h10v10"/>
+                            </svg>
+                        </span>
+                    </a>
+                @endforeach
+            </div>
 
-                                <span class="flex items-center gap-1 bg-white border border-gray-200 rounded-full px-3 py-1 text-sm text-gray-700 group-hover:bg-gray-50">
-                                    {{ ucfirst($data['country']) }}
-                                    <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                        <path d="M7 17L17 7M7 7h10v10"/>
-                                    </svg>
-                                </span>
-                            </a>
-                        @endforeach
-                    </div>
-
-                </div>
+        </div>
     </section>
 
     <!-- Our globe countries end-->
@@ -956,18 +574,7 @@
         </h1>
         <div class="mt-12 rounded-3xl md:border border-gray-400 p-4 md:p-10 flex flex-col gap-8 sm:gap-0 bg-white">
           <section class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8 w-full justify-between">
-            {{-- <button class="bg-gray-900 text-white rounded-xl md:px-10 py-2 font-semibold text-sm" type="button">
-              {{ __('Global Payments') }}
-            </button> --}}
-            {{-- <button class="bg-gray-100 text-gray-700 rounded-xl md:px-10 py-2 text-sm" type="button">
-              {{ __('Dedicated Support') }}
-            </button>
-            <button class="bg-gray-100 text-gray-700 rounded-xl md:px-10 py-2 text-sm" type="button">
-              {{ __('Prestine Security') }}
-            </button>
-            <button class="bg-gray-100 text-gray-700 rounded-xl md:px-10 py-2 text-sm" type="button">
-              {{ __('Integrations') }}
-            </button> --}}
+            
           </section>
 
           <section class="flex flex-col md:flex-row gap-y-8 w-full">
