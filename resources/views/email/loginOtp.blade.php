@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Flovide OTP</title>
+    <title>Rassurexchange OTP</title>
     <style>
         body {
             background-color: #f4f4f4;
@@ -51,11 +51,11 @@
         <h3>Hello {{ $name }},</h3>
         <h3>Your (OTP): {{ $otp }} </h3>
         <p>This OTP will expire in 5 minutes.</p>
-        <p>Thank you for choosing Flovide.
+        <p>Thank you for choosing Rassurexchange.
         </p>
         <p>Best Regards,
         </p>
-        <p>The Flovide Team</p>
+        <p>The Rassurexchange Team</p>
         <p style="font-size: 12px; color: #888;">If you did not request this, please ignore this email.</p>
 
 

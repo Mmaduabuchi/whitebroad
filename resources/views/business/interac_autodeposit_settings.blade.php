@@ -49,7 +49,7 @@
 
         <p class="text-xs text-gray-400 mb-5 flex items-start gap-1.5">
           <i class="fas fa-info-circle mt-0.5 shrink-0"></i>
-            <span>These are the emails registered with Flovide for Interac Auto Deposit on this wallet. Auto Deposit emails must end with <strong>@flovide.com</strong>, for example <code>payment@flovide.com</code>.</span>
+            <span>These are the emails registered with Rassurexchange for Interac Auto Deposit on this wallet. Auto Deposit emails must end with <strong>@Rassurexchange.com</strong>, for example <code>payment@Rassurexchange.com</code>.</span>
         </p>
 
         {{-- Table --}}
@@ -110,7 +110,7 @@
       <div class="px-6 pt-6 pb-5 border-b border-gray-100 flex items-center justify-between">
         <div>
           <h2 class="font-bold text-gray-800">New Auto Deposit Email</h2>
-          <p class="text-xs text-gray-400">Enter an Auto Deposit email ending with @flovide.com</p>
+          <p class="text-xs text-gray-400">Enter an Auto Deposit email ending with @Rassurexchange.com</p>
       </div>
         <button onclick="closeEmailModal()" class="w-8 h-8 flex items-center justify-center rounded-full hover:bg-gray-100 text-gray-400">
           <i class="fas fa-times text-sm"></i>
@@ -120,7 +120,7 @@
       <div class="p-6">
         <div id="modalEmailWrap" class="flex items-center gap-3 border-2 border-gray-200 rounded-xl px-4 py-3.5 focus-within:border-red-400 focus-within:ring-4 focus-within:ring-red-50 transition bg-gray-50">
           <i class="fas fa-at text-gray-400 text-sm shrink-0"></i>
-          <input type="email" id="modalEmailInput" placeholder="payment@flovide.com"
+          <input type="email" id="modalEmailInput" placeholder="payment@Rassurexchange.com"
             class="flex-1 bg-transparent text-sm text-gray-900 outline-none placeholder-gray-400" />
         </div>
         <p id="modalEmailError" class="hidden text-xs text-red-500 mt-2"></p>

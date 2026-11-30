@@ -33,7 +33,7 @@
                 </div>
             @endif
 
-            <section class="mb-7 overflow-hidden rounded-[28px] bg-gradient-to-br from-[#16395f] via-[#215F9C] to-[#357bb6] p-6 text-white shadow-xl shadow-blue-950/10 md:p-8">
+            <section class="mb-7 overflow-hidden rounded-[28px] bg-gradient-to-br from-[#0888b3] via-[#215F9C] to-[#357bb6] p-6 text-white shadow-xl shadow-blue-950/10 md:p-8">
                 <div class="flex flex-wrap items-end justify-between gap-5">
                     <div class="max-w-2xl">
                         <p class="text-xs font-bold uppercase tracking-[0.22em] text-blue-100">Delivery monitor</p>

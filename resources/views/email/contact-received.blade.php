@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thank You for Contacting Flovide</title>
+    <title>Thank You for Contacting Rassurexchange</title>
     <style>
         body {
             background-color: #f4f4f4;
@@ -59,7 +59,7 @@
     <h2>Hello {{ $contact->first_name }},</h2>
 
     <p>
-        Thank you for contacting <strong>Flovide</strong>.
+        Thank you for contacting <strong>Rassurexchange</strong>.
     </p>
 
     <p>
@@ -81,7 +81,7 @@
 
     <p>
         <strong>Best Regards,</strong><br>
-        The Flovide Team
+        The Rassurexchange Team
     </p>
 
     <p class="footer">

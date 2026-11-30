@@ -2,7 +2,7 @@
 <html>
 <head>
   <meta charset="utf-8">
-  <title>Flovide - Refund Successful</title>
+  <title>Rassurexchange - Refund Successful</title>
 </head>
 <body style="margin:0; padding:0; background:#eef2f8; font-family:'Segoe UI', Arial, sans-serif; color:#0f172a;">
   <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#eef2f8; padding:32px 0;">
@@ -14,8 +14,8 @@
               <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
                 <tr>
                   <td style="background:linear-gradient(135deg,#0ea5e9,#2563eb); padding:30px;">
-                    <img src="{{ asset('Logo.png') }}" alt="Flovide Logo" style="max-width:140px; display:block; margin-bottom:16px;">
-                    <div style="font-size:12px; color:#dbeafe; letter-spacing:2px; text-transform:uppercase;">Flovide Refund</div>
+                    <img src="{{ asset('Logo.png') }}" alt="Rassurexchange Logo" style="max-width:140px; display:block; margin-bottom:16px;">
+                    <div style="font-size:12px; color:#dbeafe; letter-spacing:2px; text-transform:uppercase;">Rassurexchange Refund</div>
                     <h1 style="margin:8px 0 6px; font-size:22px; font-weight:700; color:#ffffff;">Refund Processed Successfully</h1>
                     <span style="display:inline-block; background:#22c55e; color:#ffffff; font-size:12px; font-weight:600; padding:6px 12px; border-radius:999px;">
                       Refunded
@@ -64,14 +64,14 @@
               </table>
 
               <p style="margin:18px 0 0; font-size:13px; color:#64748b; text-align:center;">
-                Need help? Reply to this email and the Flovide team will assist you.
+                Need help? Reply to this email and the Rassurexchange team will assist you.
               </p>
             </td>
           </tr>
 
           <tr>
             <td align="center" style="background:#f1f5f9; padding:14px; font-size:12px; color:#94a3b8;">
-              &copy; {{ date('Y') }} Flovide. All rights reserved.
+              &copy; {{ date('Y') }} Rassurexchange. All rights reserved.
             </td>
           </tr>
         </table>

@@ -20,7 +20,7 @@
     <section class="w-full">
       <div class="rounded-[28px] bg-white shadow-[0_30px_70px_-40px_rgba(15,23,42,0.35)] border border-slate-100 overflow-hidden">
         <!-- Top bar -->
-        <div class="px-6 md:px-10 py-6 bg-[#215F9C] text-white border-b border-sky-200/70">
+        <div class="px-6 md:px-10 py-6 bg-[#0888b3] text-white border-b border-sky-200/70">
           <div class="flex items-center justify-between flex-wrap gap-4">
             <div>
               <p class="text-xs uppercase tracking-[0.3em]">Workspace</p>

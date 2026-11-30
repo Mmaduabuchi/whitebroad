@@ -86,7 +86,7 @@
             <section class="md:hidden px-4 py-3 border border-[#1E5186] rounded-2xl shadow-md">
                 <div class="flex justify-between items-center w-full">
                     <div>
-                        <img src="../asserts/mobileLogo.svg" alt="Flovide Logo" class="h-8">
+                        <img src="../asserts/mobileLogo.svg" alt="Rassurexchange Logo" class="h-8">
                     </div>
                     <div id="openSidebarBtn">
                         <img src="../asserts/menu-icon.svg" alt="Menu Icon" class="h-6">
@@ -183,7 +183,7 @@
                 <h1 class="text-4xl font-extrabold text-[#0F243D] mb-4">Privacy Policy</h1>
 
                 <p>
-                    This Privacy Policy explains how Flovide (“we”, “us”, or “our”) collects, uses, stores, and shares personal data,
+                    This Privacy Policy explains how Rassurexchange (“we”, “us”, or “our”) collects, uses, stores, and shares personal data,
                     and the circumstances under which such data may be disclosed to third parties.
                 </p>
 
@@ -194,7 +194,7 @@
 
                 <h2 class="mt-8 font-bold text-2xl">What Data Do We Collect?</h2>
                 <p>
-                    As a regulated financial service provider, Flovide is legally required to collect, verify, and retain certain
+                    As a regulated financial service provider, Rassurexchange is legally required to collect, verify, and retain certain
                     information about you and, where applicable, the recipients of your transactions.
                 </p>
 
@@ -264,7 +264,7 @@
                                     information solely to perform identity verification services and are contractually
                                     required to protect the confidentiality and security of the information. Sumsub does
                                     not use your biometric data for any purpose other than performing identity verification
-                                    for Flovide, and does not sell it to third parties.
+                                    for Rassurexchange, and does not sell it to third parties.
                                 </span>
                             </p>
                         </div>
@@ -317,7 +317,7 @@
                 <h2 class="mt-10 font-bold text-2xl">Data Storage and Security</h2>
                 <p>
                     All personal data, including biometric and identity verification data, is encrypted and stored on secure
-                    servers. Access is limited to authorised Flovide staff and our verification partner Sumsub, only for the
+                    servers. Access is limited to authorised Rassurexchange staff and our verification partner Sumsub, only for the
                     purposes described above. All communications are protected using TLS encryption.
                 </p>
                 <p>
@@ -338,7 +338,7 @@
                 <p>
                     We do not sell personal data. Data is shared only with regulators, financial partners, and service
                     providers where required by law and protected by appropriate safeguards. This includes sharing your selfie
-                    and identity documents with Sumsub strictly for the purpose of verifying your identity. Flovide does not
+                    and identity documents with Sumsub strictly for the purpose of verifying your identity. Rassurexchange does not
                     sell, rent, or share users' face data with advertisers or other unrelated third parties.
                 </p>
 
@@ -360,7 +360,7 @@
 
                 <h2 class="mt-10 font-bold text-2xl">Changes to This Privacy Policy</h2>
                 <p>
-                    This Privacy Policy may be updated from time to time. Continued use of Flovide constitutes acceptance of any changes.
+                    This Privacy Policy may be updated from time to time. Continued use of Rassurexchange constitutes acceptance of any changes.
                 </p>
 
                 <p class="mt-12 text-sm text-gray-500">
@@ -378,23 +378,23 @@
             <!-- UK -->
             <div id="uk-agreement" class="policy-content prose prose-lg max-w-none hidden">
                 <h1 class="text-3xl font-bold text-[#0F243D]">Privacy Policy – United Kingdom / International</h1>
-                <p><strong>Flovide</strong><br>Last updated: 30/03/2025</p>
+                <p><strong>Rassurexchange</strong><br>Last updated: 30/03/2025</p>
 
                 <h3>1. Introduction</h3>
                 <p>
-                    This Privacy Policy explains how Flovide (“Flovide”, “we”, “us”, or “our”) collects, uses, stores, 
+                    This Privacy Policy explains how Rassurexchange (“Rassurexchange”, “we”, “us”, or “our”) collects, uses, stores, 
                     discloses, and protects personal information when you access or use our website, mobile applications, 
                     and financial services (collectively, the “Services”).
                 </p>
                 <p>
-                    Flovide provides financial technology and money transfer services and is committed to safeguarding 
+                    Rassurexchange provides financial technology and money transfer services and is committed to safeguarding 
                     your privacy in compliance with applicable data protection and financial regulations, including 
                     GDPR, UK Data Protection Act, AML, and KYC laws.
                 </p>
 
                 <h3>2. Scope of This Privacy Policy</h3>
                 <ul>
-                    <li>Users of Flovide’s Services</li>
+                    <li>Users of Rassurexchange’s Services</li>
                     <li>Website and mobile application visitors</li>
                     <li>Customers and transaction recipients</li>
                 </ul>
@@ -500,7 +500,7 @@
 
                 <h3>14. Contact Us</h3>
                 <p>
-                    For privacy inquiries, please contact: <strong>support@flovide.com</strong>
+                    For privacy inquiries, please contact: <strong>support@Rassurexchange.com</strong>
                 </p>
 
                 <h3>15. Governing Law</h3>
@@ -512,12 +512,12 @@
             <!-- US -->
             <div id="us-agreement" class="policy-content prose prose-lg max-w-none hidden">
                 <h1 class="text-3xl font-bold text-[#0F243D]">Privacy Policy – United States</h1>
-                <p><strong>Flovide</strong><br>Last updated: 30/03/2025</p>
+                <p><strong>Rassurexchange</strong><br>Last updated: 30/03/2025</p>
                 {{-- <p>Referral rewards apply only to verified users.</p> --}}
 
                 <h3>1. Introduction</h3>
                 <p>
-                    This Privacy Policy explains how Flovide (“Flovide”, “we”, “us”, or “our”) collects, uses, stores, 
+                    This Privacy Policy explains how Rassurexchange (“Rassurexchange”, “we”, “us”, or “our”) collects, uses, stores, 
                     discloses, and protects personal information when you access or use our website, mobile applications, 
                     and financial services (collectively, the “Services”). This policy is designed to comply with applicable 
                     U.S. federal and state privacy laws including GLBA, CCPA, CPRA, and AML/KYC requirements.
@@ -525,7 +525,7 @@
 
                 <h3>2. Scope</h3>
                 <ul>
-                    <li>Individuals using Flovide’s Services</li>
+                    <li>Individuals using Rassurexchange’s Services</li>
                     <li>Visitors to our website or mobile applications</li>
                     <li>Customers, prospective customers, and transaction recipients</li>
                 </ul>
@@ -601,7 +601,7 @@
                 <p>
                     California residents may request information on data collected — including biometric data collected
                     for identity verification — correct inaccuracies, request deletion, and are protected under
-                    CCPA/CPRA. Flovide does not sell personal information.
+                    CCPA/CPRA. Rassurexchange does not sell personal information.
                 </p>
 
                 <h3>12. Cookies & Tracking</h3>
@@ -622,12 +622,12 @@
 
                 <h3>15. Contact Us</h3>
                 <p>
-                    For questions or privacy requests, contact: <strong>support@flovide.com</strong>
+                    For questions or privacy requests, contact: <strong>support@Rassurexchange.com</strong>
                 </p>
 
                 <h3>16. Governing Law</h3>
                 <p>
-                    This Policy is governed by applicable U.S. federal and state laws where Flovide operates.
+                    This Policy is governed by applicable U.S. federal and state laws where Rassurexchange operates.
                 </p>
             </div>
 
@@ -635,11 +635,11 @@
 <!-- Canada -->
 <div id="ca-agreement" class="policy-content prose prose-lg max-w-none hidden">
     <h1 class="text-3xl font-bold text-[#0F243D]">Privacy Policy – Canada</h1>
-    <p><strong>Flovide</strong><br>Last updated: 30/02/2025</p>
+    <p><strong>Rassurexchange</strong><br>Last updated: 30/02/2025</p>
 
     <h3>1. Introduction</h3>
     <p>
-        This Privacy Policy describes how Flovide (“Flovide”, “we”, “us”, or “our”) collects, uses, discloses, 
+        This Privacy Policy describes how Rassurexchange (“Rassurexchange”, “we”, “us”, or “our”) collects, uses, discloses, 
         stores, and protects personal information when you access or use our website, mobile applications, 
         and financial services (collectively, the “Services”). We comply with Canadian privacy laws including 
         PIPEDA, applicable provincial laws (e.g., Quebec Law 25), and AML/KYC obligations under FINTRAC.
@@ -647,7 +647,7 @@
 
     <h3>2. Scope</h3>
     <ul>
-        <li>Customers using Flovide’s Services</li>
+        <li>Customers using Rassurexchange’s Services</li>
         <li>Visitors to our website or mobile applications</li>
         <li>Individuals whose personal information is processed in connection with transactions (including recipients)</li>
     </ul>
@@ -719,7 +719,7 @@
 
     <h3>11. Your Privacy Rights (Canada)</h3>
     <ul>
-        <li>Access personal information held by Flovide</li>
+        <li>Access personal information held by Rassurexchange</li>
         <li>Request correction of inaccurate/incomplete info</li>
         <li>Withdraw consent (subject to legal limits)</li>
         <li>Challenge compliance with privacy laws</li>
@@ -750,12 +750,12 @@
 
     <h3>16. Contact</h3>
     <p>
-        Questions or requests: <strong>support@flovide.com</strong>
+        Questions or requests: <strong>support@Rassurexchange.com</strong>
     </p>
 
     <h3>17. Governing Law</h3>
     <p>
-        Governed by Canadian federal laws and applicable provincial laws where Flovide operates.
+        Governed by Canadian federal laws and applicable provincial laws where Rassurexchange operates.
     </p>
 </div>
 
@@ -765,11 +765,11 @@
             <!-- Nigeria -->
             <div id="ng-agreement" class="policy-content prose prose-lg max-w-none hidden">
                 <h1 class="text-3xl font-bold text-[#0F243D]">Privacy Policy & Terms and Conditions — Nigeria</h1>
-                <p class="text-sm text-gray-500">Flovide • Last Updated: 23 January 2026</p>
+                <p class="text-sm text-gray-500">Rassurexchange • Last Updated: 23 January 2026</p>
 
                 <h2 class="mt-6 font-bold text-2xl">1. Introduction</h2>
                 <p>
-                    This Privacy Policy and Terms and Conditions (“Policy”) explain how Flovide (“we”, “us”, “our”) collects, uses,
+                    This Privacy Policy and Terms and Conditions (“Policy”) explain how Rassurexchange (“we”, “us”, “our”) collects, uses,
                     stores, and shares personal data, and the terms governing your use of our services in Nigeria.
                 </p>
                 <p>
@@ -873,7 +873,7 @@
                 <h2 class="mt-6 font-bold text-2xl">10. Terms of Use</h2>
 
                 <h3 class="mt-4 font-semibold">Eligibility</h3>
-                <p>You must be at least 18 years old to use Flovide.</p>
+                <p>You must be at least 18 years old to use Rassurexchange.</p>
 
                 <h3 class="mt-4 font-semibold">User Obligations</h3>
                 <ul>
@@ -894,7 +894,7 @@
 
                 <h2 class="mt-6 font-bold text-2xl">11. Policy Updates</h2>
                 <p>
-                    This Policy may be updated periodically. Continued use of Flovide constitutes acceptance of any changes.
+                    This Policy may be updated periodically. Continued use of Rassurexchange constitutes acceptance of any changes.
                 </p>
             </div>
 
@@ -903,13 +903,13 @@
 
                 <h3>1. Informal Resolution</h3>
                 <p>
-                    If you have any complaint or dispute arising out of or relating to your use of Flovide’s services, 
-                    you agree to first contact Flovide and attempt to resolve the issue informally. Complaints should be 
+                    If you have any complaint or dispute arising out of or relating to your use of Rassurexchange’s services, 
+                    you agree to first contact Rassurexchange and attempt to resolve the issue informally. Complaints should be 
                     submitted through our customer support channels or via email to our designated support address at 
-                    <strong>support@flovide.com</strong>.
+                    <strong>support@Rassurexchange.com</strong>.
                 </p>
                 <p>
-                    Flovide will acknowledge and investigate complaints promptly and will make reasonable efforts to 
+                    Rassurexchange will acknowledge and investigate complaints promptly and will make reasonable efforts to 
                     resolve the dispute within a commercially reasonable timeframe, in line with applicable Central Bank 
                     of Nigeria (CBN) consumer protection guidelines.
                 </p>
@@ -917,7 +917,7 @@
                 <h3>2. Escalation</h3>
                 <p>
                     Where a dispute cannot be resolved through informal means, either party may escalate the matter in writing 
-                    for further review. Flovide may request additional information to facilitate resolution.
+                    for further review. Rassurexchange may request additional information to facilitate resolution.
                 </p>
                 <p>
                     If the dispute remains unresolved after escalation, it shall be referred to arbitration in accordance 

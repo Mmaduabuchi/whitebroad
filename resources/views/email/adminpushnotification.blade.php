@@ -54,7 +54,7 @@
         <p>{!! nl2br(e($messageBody)) !!}</p>
         <p>Best Regards,
         </p>
-        <p>Flovide</p>
+        <p>Rassurexchange</p>
 
 
         <!-- Social Media Icons -->

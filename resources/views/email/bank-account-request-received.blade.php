@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Flovide New Bank Account Request</title>
+    <title>Rassurexchange New Bank Account Request</title>
     <style>
         body {
             background-color: #f4f4f4;
@@ -78,7 +78,7 @@
         </p>
 
         <p>
-            Please log in to the Flovide admin dashboard to review this request.
+            Please log in to the Rassurexchange admin dashboard to review this request.
         </p>
         
         <!-- Social Media Icons -->

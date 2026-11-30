@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>{{ $post->meta_title ?? $post->title }} | Flovide Blog</title>
+        <title>{{ $post->meta_title ?? $post->title }} | Rassurexchange Blog</title>
                <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('logo.png') }}">
             <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('logo.png') }}">
             <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('logo.png') }}">
@@ -30,8 +30,8 @@
         
         <style>
             :root {
-                --flovide-blue: #1E5186;
-                --flovide-light-blue: #F0F7FF;
+                --Rassurexchange-blue: #1E5186;
+                --Rassurexchange-light-blue: #F0F7FF;
                 --text-main: #1A1A1A;
                 --text-muted: #666666;
             }
@@ -40,9 +40,9 @@
                 font-family: 'Inter', sans-serif;
                 background-color: #FFFFFF; 
             }
-            .bg-flovide { background-color: var(--flovide-blue); }
-            .text-flovide { color: var(--flovide-blue); }
-            .border-flovide { border-color: var(--flovide-blue); }
+            .bg-Rassurexchange { background-color: var(--Rassurexchange-blue); }
+            .text-Rassurexchange { color: var(--Rassurexchange-blue); }
+            .border-Rassurexchange { border-color: var(--Rassurexchange-blue); }
             
             .premium-card {
                 transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -55,8 +55,8 @@
             }
             
             .category-tag {
-                background-color: var(--flovide-light-blue);
-                color: var(--flovide-blue);
+                background-color: var(--Rassurexchange-light-blue);
+                color: var(--Rassurexchange-blue);
                 font-size: 0.75rem;
                 font-weight: 600;
                 text-transform: uppercase;
@@ -145,7 +145,7 @@
                 <section class="md:hidden px-4 py-3 border border-[#1E5186] rounded-2xl shadow-md">
                     <div class="flex justify-between items-center w-full">
                         <div>
-                            <img src="{{ asset('../asserts/mobileLogo.svg') }}" alt="Flovide Logo" class="h-8">
+                            <img src="{{ asset('../asserts/mobileLogo.png') }}" alt="Rassurexchange Logo" class="h-8">
                         </div>
                         <div id="openSidebarBtn">
                             <img src="{{ asset('../asserts/menu-icon.svg') }}" alt="Menu Icon" class="h-6">
@@ -173,7 +173,7 @@
 
             <!-- Back Button and Category Info -->
             <div class="max-w-4xl mx-auto px-6">
-                <a href="{{ route('blog') }}" class="inline-flex items-center text-sm font-semibold text-flovide hover:underline gap-2 mb-6">
+                <a href="{{ route('blog') }}" class="inline-flex items-center text-sm font-semibold text-Rassurexchange hover:underline gap-2 mb-6">
                     <i class="fas fa-arrow-left"></i> Back to Blog
                 </a>
             </div>
@@ -263,7 +263,7 @@
                             @endif
                         </div>
                         <div class="text-center md:text-left flex-grow">
-                            <span class="text-[10px] font-bold tracking-wider text-flovide uppercase">Written by</span>
+                            <span class="text-[10px] font-bold tracking-wider text-Rassurexchange uppercase">Written by</span>
                             <h3 class="text-lg font-bold text-gray-900 mb-1">{{ $post->author->name }}</h3>
                             <p class="text-xs text-gray-500 mb-3">{{ $post->author->role ?? 'Contributor' }}</p>
                             @if($post->author->experience)

@@ -48,14 +48,14 @@
     <div class="container">
         <img src="{{ asset('Logo.png') }}" alt="Company Logo" style="max-width: 60%; margin-bottom: 20px;">
 
-        <h1>Verify Your Flovide Email Account🌟 </h1>
+        <h1>Verify Your Rassurexchange Email Account🌟 </h1>
         <h3>Dear {{ $user->business_name }}!,</h3>
         <h3>Your (OTP): {{ $email_verification_otp }} </h3>
-        <p>Thank you for choosing Flovide.
+        <p>Thank you for choosing Rassurexchange.
         </p>
         <p>Best Regards,
         </p>
-        <p>The Flovide Team</p>
+        <p>The Rassurexchange Team</p>
 
 
         <!-- Social Media Icons -->

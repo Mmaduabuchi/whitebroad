@@ -48,13 +48,13 @@
     <div class="container">
         <img src="{{ asset('Logo.png') }}" alt="Company Logo" style="max-width: 60%; margin-bottom: 20px;">
 
-        <h1>Welcome to Flovide! 🚀</h1>
+        <h1>Welcome to Rassurexchange! 🚀</h1>
         <h3>Dear {{ $user->business_name }}!,</h3>
-        <p>Welcome to Flovide, We are thrilled to have you on board.</p>
-        <p>As our CEO, often says, "At Flovide, we're not just a platform;
+        <p>Welcome to Rassurexchange, We are thrilled to have you on board.</p>
+        <p>As our CEO, often says, "At Rassurexchange, we're not just a platform;
              we're a community that values convenience, security, and speed. Your journey with us is about to get extraordinary!"
         </p>
-        <p>Thank you for choosing Flovide.
+        <p>Thank you for choosing Rassurexchange.
         </p>
         <p>Best Regards,
         </p>

@@ -3,7 +3,7 @@
   <section class="hidden md:flex items-center justify-between px-6 py-4 max-w-[1200px] mx-auto">
     <!-- Left: Logo -->
     <a class="flex items-center space-x-1" href="{{ route('personal') }}">
-      <img src="{{asset('../asserts/homepage/Logo.png')}}" alt="Logo" />
+      <img src="{{asset('../asserts/homepage/Logo.png')}}" alt="Logo" class="w-20 h-20" />
     </a>
 
     <!-- Center: Navigation Links -->

@@ -146,7 +146,7 @@
             <section class="md:hidden px-4 py-3 border border-[#1E5186] rounded-2xl shadow-md">
                 <div class="flex justify-between items-center w-full">
                     <div>
-                        <img src="../asserts/mobileLogo.svg" alt="Flovide Logo" class="h-8">
+                        <img src="../asserts/mobileLogo.svg" alt="Rassurexchange Logo" class="h-8">
                     </div>
                     <div id="openSidebarBtn">
                         <img src="../asserts/menu-icon.svg" alt="Menu Icon" class="h-6">
@@ -191,7 +191,7 @@
                         </h1>
 
                         <p class="mt-6 max-w-3xl text-lg md:text-xl text-slate-200 leading-8">
-                            A clear and trustworthy overview of how users access, use, and interact with Flovide’s services, products, and platform.
+                            A clear and trustworthy overview of how users access, use, and interact with Rassurexchange’s services, products, and platform.
                         </p>
 
                         <div class="mt-8 flex flex-wrap gap-4">
@@ -305,14 +305,14 @@
                         <section id="acceptance">
                             <h2>1. Acceptance of Terms</h2>
                             <p>
-                                By accessing or using Flovide’s website, application, APIs, payment tools, or related services, you agree to comply with and be legally bound by these Terms and Conditions. If you do not agree with any part of these terms, you should discontinue use of the platform immediately.
+                                By accessing or using Rassurexchange’s website, application, APIs, payment tools, or related services, you agree to comply with and be legally bound by these Terms and Conditions. If you do not agree with any part of these terms, you should discontinue use of the platform immediately.
                             </p>
                         </section>
 
                         <section id="services">
                             <h2>2. Use of Services</h2>
                             <p>
-                                Flovide provides financial technology services subject to applicable law, operational policies, and service-specific product conditions. Users agree to use the platform only for lawful and authorized purposes.
+                                Rassurexchange provides financial technology services subject to applicable law, operational policies, and service-specific product conditions. Users agree to use the platform only for lawful and authorized purposes.
                             </p>
                             <ul>
                                 <li>You must provide accurate, complete, and up-to-date information.</li>
@@ -328,7 +328,7 @@
                             </p>
                             <ul>
                                 <li>Keep your access details secure at all times.</li>
-                                <li>Notify Flovide immediately if you detect suspicious or unauthorized access.</li>
+                                <li>Notify Rassurexchange immediately if you detect suspicious or unauthorized access.</li>
                                 <li>Ensure your profile and business information remain current and accurate.</li>
                             </ul>
                         </section>
@@ -336,7 +336,7 @@
                         <section id="payments">
                             <h2>4. Payments and Fees</h2>
                             <p>
-                                Use of the platform may attract service charges, transaction fees, taxes, settlement deductions, or third-party partner costs. By initiating or receiving services through the platform, you agree to the applicable fee structure communicated by Flovide.
+                                Use of the platform may attract service charges, transaction fees, taxes, settlement deductions, or third-party partner costs. By initiating or receiving services through the platform, you agree to the applicable fee structure communicated by Rassurexchange.
                             </p>
                             <p>
                                 Fees may be revised from time to time, and updated pricing may take effect after notice is provided through official communication channels.
@@ -346,14 +346,14 @@
                         <section id="privacy">
                             <h2>5. Privacy and Data Protection</h2>
                             <p>
-                                Flovide may collect, use, store, and share personal or transactional data where necessary to deliver services, prevent fraud, meet legal obligations, improve product performance, and support users. All such handling should align with applicable privacy requirements and Flovide’s Privacy Policy.
+                                Rassurexchange may collect, use, store, and share personal or transactional data where necessary to deliver services, prevent fraud, meet legal obligations, improve product performance, and support users. All such handling should align with applicable privacy requirements and Rassurexchange’s Privacy Policy.
                             </p>
                         </section>
 
                         <section id="restricted">
                             <h2>6. Restricted Activities</h2>
                             <p>
-                                You may not use the platform for unlawful, deceptive, abusive, or prohibited activities. Flovide reserves the right to review, delay, reject, suspend, or report suspicious activity where necessary.
+                                You may not use the platform for unlawful, deceptive, abusive, or prohibited activities. Rassurexchange reserves the right to review, delay, reject, suspend, or report suspicious activity where necessary.
                             </p>
                             <ul>
                                 <li>Fraud, identity misrepresentation, or false account ownership claims.</li>
@@ -366,14 +366,14 @@
                         <section id="liability">
                             <h2>7. Limitation of Liability</h2>
                             <p>
-                                To the fullest extent permitted by law, Flovide shall not be liable for indirect, incidental, consequential, punitive, or special damages arising from use of the platform, including service interruptions, third-party downtime, delayed processing, or losses outside Flovide’s reasonable control.
+                                To the fullest extent permitted by law, Rassurexchange shall not be liable for indirect, incidental, consequential, punitive, or special damages arising from use of the platform, including service interruptions, third-party downtime, delayed processing, or losses outside Rassurexchange’s reasonable control.
                             </p>
                         </section>
 
                         <section id="termination">
                             <h2>8. Suspension or Termination</h2>
                             <p>
-                                Flovide may suspend, restrict, or terminate access to any service or account where there is a breach of these terms, suspected fraud, legal exposure, compliance concerns, operational risk, or any other reason reasonably necessary to protect users, partners, or the platform.
+                                Rassurexchange may suspend, restrict, or terminate access to any service or account where there is a breach of these terms, suspected fraud, legal exposure, compliance concerns, operational risk, or any other reason reasonably necessary to protect users, partners, or the platform.
                             </p>
                         </section>
 
@@ -387,7 +387,7 @@
                         <section id="contact">
                             <h2>10. Contact Information</h2>
                             <p>
-                                Questions, complaints, or legal concerns regarding these Terms and Conditions may be directed to Flovide through the official support or contact channels listed on the website or application.
+                                Questions, complaints, or legal concerns regarding these Terms and Conditions may be directed to Rassurexchange through the official support or contact channels listed on the website or application.
                             </p>
                         </section>
                     </div>

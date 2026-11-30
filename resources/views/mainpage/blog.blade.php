@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Flovide Blog | Insights on Digital Payments & Remittances</title>
+        <title>Rassurexchange Blog | Insights on Digital Payments & Remittances</title>
            <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('logo.png') }}">
         <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('logo.png') }}">
         <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('logo.png') }}">
@@ -18,8 +18,8 @@
         <script src='//fw-cdn.com/16096204/7073720.js' chat='true'></script>
         <style>
             :root {
-                --flovide-blue: #1E5186;
-                --flovide-light-blue: #F0F7FF;
+                --Rassurexchange-blue: #1E5186;
+                --Rassurexchange-light-blue: #F0F7FF;
                 --text-main: #1A1A1A;
                 --text-muted: #666666;
             }
@@ -29,9 +29,9 @@
                 /* color: var(--text-main); */
                 background-color: #FFFFFF; 
             }
-            .bg-flovide { background-color: var(--flovide-blue); }
-            .text-flovide { color: var(--flovide-blue); }
-            .border-flovide { border-color: var(--flovide-blue); }
+            .bg-Rassurexchange { background-color: var(--Rassurexchange-blue); }
+            .text-Rassurexchange { color: var(--Rassurexchange-blue); }
+            .border-Rassurexchange { border-color: var(--Rassurexchange-blue); }
             
             .premium-card {
                 transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -44,8 +44,8 @@
             }
             
             .category-tag {
-                background-color: var(--flovide-light-blue);
-                color: var(--flovide-blue);
+                background-color: var(--Rassurexchange-light-blue);
+                color: var(--Rassurexchange-blue);
                 font-size: 0.75rem;
                 font-weight: 600;
                 text-transform: uppercase;
@@ -71,7 +71,7 @@
                     <section class="md:hidden px-4 py-3 border border-[#1E5186] rounded-2xl shadow-md">
                         <div class="flex justify-between items-center w-full">
                             <div>
-                                <img src="../asserts/mobileLogo.svg" alt="Flovide Logo" class="h-8">
+                                <img src="../asserts/mobileLogo.png" alt="Rassurexchange Logo" class="h-8">
                             </div>
                             <div id="openSidebarBtn">
                                 <img src="../asserts/menu-icon.svg" alt="Menu Icon" class="h-6">
@@ -103,7 +103,7 @@
                 <div class="hero-shape bg-blue-100 w-96 h-96 bottom-[-100px] right-[-100px] rounded-full"></div>
                 
                 <div class="max-w-6xl mx-auto text-center">
-                    <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-6">Flovide Blog</h1>
+                    <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-6">Rassurexchange Blog</h1>
                     <p class="text-lg md:text-xl text-gray-500 max-w-2xl mx-auto leading-relaxed">
                         Insights, updates, and guides on digital payments, money transfers, and financial growth.
                     </p>
@@ -114,12 +114,12 @@
             <section class="max-w-6xl mx-auto px-6 mb-16">
                 <div class="flex flex-wrap justify-center gap-3">
                     <a href="{{ route('blog') }}"
-                       class="px-6 py-2 rounded-full border text-sm font-medium transition {{ !$activeCategory ? 'border-flovide bg-flovide text-white' : 'border-gray-200 hover:border-flovide hover:text-flovide' }}">
+                       class="px-6 py-2 rounded-full border text-sm font-medium transition {{ !$activeCategory ? 'border-Rassurexchange bg-Rassurexchange text-white' : 'border-gray-200 hover:border-Rassurexchange hover:text-Rassurexchange' }}">
                         All Topics
                     </a>
                     @foreach($categories as $cat)
                     <a href="{{ route('blog', ['category' => $cat->slug]) }}"
-                       class="px-6 py-2 rounded-full border text-sm font-medium transition {{ $activeCategory && $activeCategory->id === $cat->id ? 'border-flovide bg-flovide text-white' : 'border-gray-200 hover:border-flovide hover:text-flovide' }}">
+                       class="px-6 py-2 rounded-full border text-sm font-medium transition {{ $activeCategory && $activeCategory->id === $cat->id ? 'border-Rassurexchange bg-Rassurexchange text-white' : 'border-gray-200 hover:border-Rassurexchange hover:text-Rassurexchange' }}">
                         {{ $cat->name }}
                     </a>
                     @endforeach
@@ -156,7 +156,7 @@
                                 <span>{{ $featuredPost->read_time }} min read</span>
                             @endif
                         </div>
-                        <div class="mt-6 flex items-center gap-2 text-flovide font-semibold text-sm">
+                        <div class="mt-6 flex items-center gap-2 text-Rassurexchange font-semibold text-sm">
                             Read article
                             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 5l7 7-7 7"/></svg>
                         </div>
@@ -216,7 +216,7 @@
                     <svg class="mx-auto mb-4 text-gray-300" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
                     <p class="text-gray-400 text-lg">No articles found{{ $activeCategory ? ' in this category' : '' }}.</p>
                     @if($activeCategory)
-                        <a href="{{ route('blog') }}" class="mt-4 inline-block text-sm font-semibold text-flovide">Browse all articles →</a>
+                        <a href="{{ route('blog') }}" class="mt-4 inline-block text-sm font-semibold text-Rassurexchange">Browse all articles →</a>
                     @endif
                 </div>
                 @endif
@@ -229,21 +229,21 @@
                         @if($posts->onFirstPage())
                             <span class="px-4 py-2 rounded-full border border-gray-200 text-gray-300 text-sm cursor-not-allowed">← Prev</span>
                         @else
-                            <a href="{{ $posts->previousPageUrl() }}" class="px-4 py-2 rounded-full border border-gray-200 text-gray-600 text-sm hover:border-flovide hover:text-flovide transition">← Prev</a>
+                            <a href="{{ $posts->previousPageUrl() }}" class="px-4 py-2 rounded-full border border-gray-200 text-gray-600 text-sm hover:border-Rassurexchange hover:text-Rassurexchange transition">← Prev</a>
                         @endif
 
                         {{-- Page Numbers --}}
                         @foreach($posts->getUrlRange(max(1, $posts->currentPage() - 2), min($posts->lastPage(), $posts->currentPage() + 2)) as $page => $url)
                             @if($page == $posts->currentPage())
-                                <span class="px-4 py-2 rounded-full text-sm font-semibold text-white bg-flovide border border-flovide">{{ $page }}</span>
+                                <span class="px-4 py-2 rounded-full text-sm font-semibold text-white bg-Rassurexchange border border-Rassurexchange">{{ $page }}</span>
                             @else
-                                <a href="{{ $url }}" class="px-4 py-2 rounded-full border border-gray-200 text-sm text-gray-600 hover:border-flovide hover:text-flovide transition">{{ $page }}</a>
+                                <a href="{{ $url }}" class="px-4 py-2 rounded-full border border-gray-200 text-sm text-gray-600 hover:border-Rassurexchange hover:text-Rassurexchange transition">{{ $page }}</a>
                             @endif
                         @endforeach
 
                         {{-- Next --}}
                         @if($posts->hasMorePages())
-                            <a href="{{ $posts->nextPageUrl() }}" class="px-4 py-2 rounded-full border border-gray-200 text-gray-600 text-sm hover:border-flovide hover:text-flovide transition">Next →</a>
+                            <a href="{{ $posts->nextPageUrl() }}" class="px-4 py-2 rounded-full border border-gray-200 text-gray-600 text-sm hover:border-Rassurexchange hover:text-Rassurexchange transition">Next →</a>
                         @else
                             <span class="px-4 py-2 rounded-full border border-gray-200 text-gray-300 text-sm cursor-not-allowed">Next →</span>
                         @endif
@@ -256,17 +256,17 @@
 
             <!-- Call to Action Section -->
             <section class="max-w-5xl mx-auto px-6 mb-24">
-                <div class="bg-flovide rounded-[2rem] p-10 md:p-16 text-center text-white relative overflow-hidden">
+                <div class="bg-Rassurexchange rounded-[2rem] p-10 md:p-16 text-center text-white relative overflow-hidden">
                     <!-- Decorative circle -->
                     <div class="absolute top-[-50px] left-[-50px] w-64 h-64 bg-white opacity-5 rounded-full"></div>
                     
                     <div class="relative z-10">
-                        <h2 class="text-3xl md:text-4xl font-bold mb-6">Send money globally with Flovide</h2>
+                        <h2 class="text-3xl md:text-4xl font-bold mb-6">Send money globally with Rassurexchange</h2>
                         <p class="text-blue-100 text-lg mb-10 max-w-xl mx-auto font-light">
-                            Join thousands of users who trust Flovide for fast, secure, and affordable international payments.
+                            Join thousands of users who trust Rassurexchange for fast, secure, and affordable international payments.
                         </p>
                         <div class="flex flex-col sm:flex-row justify-center gap-4">
-                            {{-- <button class="bg-white text-flovide px-8 py-4 rounded-full font-bold hover:bg-blue-50 transition">Get Started</button>
+                            {{-- <button class="bg-white text-Rassurexchange px-8 py-4 rounded-full font-bold hover:bg-blue-50 transition">Get Started</button>
                             <button class="border border-white border-opacity-30 text-white px-8 py-4 rounded-full font-bold hover:bg-white hover:bg-opacity-10 transition">Contact Sales</button> --}}
                         </div>
                     </div>

@@ -311,8 +311,8 @@
                 Apply Now <i class="fas fa-arrow-right ml-2"></i>
             </a> --}}
 
-             <a href="mailto:career@flovide.com" class="inline-block bg-[#F6B34A] text-[#0F243D] font-semibold py-3 px-8 rounded-full hover:bg-[#F6B34A]/90 transition-colors text-lg shadow-md">
-                    career@flovide.com <i class="fas fa-envelope ml-2"></i>
+             <a href="mailto:career@Rassurexchange.com" class="inline-block bg-[#F6B34A] text-[#0F243D] font-semibold py-3 px-8 rounded-full hover:bg-[#F6B34A]/90 transition-colors text-lg shadow-md">
+                    career@Rassurexchange.com <i class="fas fa-envelope ml-2"></i>
                 </a>
         </div>
     @empty
@@ -385,8 +385,8 @@
                 <p class="text-lg text-gray-600 mb-6">
                     We're always on the lookout for exceptional talent. Send us your resume and a cover letter to:
                 </p>
-                <a href="mailto:career@flovide.com" class="inline-block bg-[#F6B34A] text-[#0F243D] font-semibold py-3 px-8 rounded-full hover:bg-[#F6B34A]/90 transition-colors text-lg shadow-md">
-                    career@flovide.com <i class="fas fa-envelope ml-2"></i>
+                <a href="mailto:career@Rassurexchange.com" class="inline-block bg-[#F6B34A] text-[#0F243D] font-semibold py-3 px-8 rounded-full hover:bg-[#F6B34A]/90 transition-colors text-lg shadow-md">
+                    career@Rassurexchange.com <i class="fas fa-envelope ml-2"></i>
                 </a>
             </div>
         </section>

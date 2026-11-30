@@ -139,7 +139,7 @@
                      <section class="relative">
                 <div class="max-w-[300px] px-10 absolute top-10">
                     <a href="{{ route('personal') }}">
-                        <img src="../asserts/auth/Logo.svg" alt="" class="w-[90px]" />
+                        <img src="../asserts/auth/Logo.png" alt="" class="w-[90px]" />
                     </a>
                 </div>
             </section>

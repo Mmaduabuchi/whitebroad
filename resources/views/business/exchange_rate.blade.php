@@ -13,7 +13,7 @@
 
     <section class="mx-auto max-w-6xl">
       <div class="rounded-3xl bg-white shadow-[0_30px_70px_-40px_rgba(15,23,42,0.35)] border border-slate-100 overflow-hidden">
-        <div class="px-6 md:px-10 py-8 bg-[#215F9C] text-white border-b border-sky-200/70">
+        <div class="px-6 md:px-10 py-8 bg-[#0888b3] text-white border-b border-sky-200/70">
           <div class="flex items-center justify-between flex-wrap gap-4">
             <div>
               <p class="text-xs uppercase tracking-[0.3em]">Exchange</p>
@@ -89,7 +89,7 @@
               <!-- Swap -->
               <div class="flex justify-center">
                 <button id="swapBtn" type="button"
-                  class="w-10 h-10 rounded-full bg-blue-600 text-white flex items-center justify-center shadow hover:bg-blue-700 transition">
+                  class="w-10 h-10 rounded-full bg-[#0888b3] text-white flex items-center justify-center shadow hover:bg-blue-700 transition">
                   <i class="fas fa-exchange-alt text-sm"></i>
                 </button>
               </div>
@@ -134,7 +134,7 @@
                 </div>
               </div>
 
-              <button class="w-full bg-[#215F9C] text-white py-3 rounded-xl hover:bg-slate-800 transition">
+              <button class="w-full bg-[#0888b3] text-white py-3 rounded-xl hover:bg-slate-800 transition">
                 Exchange Now
               </button>
             </form>

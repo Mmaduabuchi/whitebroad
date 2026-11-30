@@ -19,7 +19,7 @@
       <div class="rounded-3xl bg-white shadow-[0_30px_70px_-40px_rgba(15,23,42,0.35)] border border-slate-100 overflow-hidden">
 
         <!-- Header -->
-        <div class="px-6 md:px-10 py-8 bg-[#215F9C] text-white border-b border-sky-200/70">
+        <div class="px-6 md:px-10 py-8 bg-[#0888b3] text-white border-b border-sky-200/70">
           <div class="flex items-center justify-between flex-wrap gap-4">
             <div>
               <p class="text-xs uppercase tracking-[0.3em]">Balances</p>
@@ -131,7 +131,7 @@
               </div>
 
               <button id="bankAccountForm"
-                class="self-start bg-blue-600 text-white font-semibold text-sm rounded-full py-2.5 px-6 mt-2 hover:bg-blue-700 transition disabled:opacity-50 disabled:cursor-not-allowed"
+                class="self-start bg-[#0888b3] text-white font-semibold text-sm rounded-full py-2.5 px-6 mt-2 hover:bg-blue-700 transition disabled:opacity-50 disabled:cursor-not-allowed"
                 type="submit"
                 @disabled($currencies->isEmpty())>
                 {{ __('Add Account') }}

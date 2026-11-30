@@ -272,7 +272,7 @@
               {{ __('Affordable Plans for Every Budget, Choose Yours') }}
             </h1>
             <p class="text-sm font-normal max-w-xl mx-auto">
-              {{ __('Flovide offers a range of pricing plans to fit every budget and level of need. Whether you’re a solo professional or a business.') }}
+              {{ __('Rassurexchange offers a range of pricing plans to fit every budget and level of need. Whether you’re a solo professional or a business.') }}
             </p>
           </div>
 
@@ -436,7 +436,7 @@
                 <article
                   class="min-w-full md:min-w-[33.3333%] bg-gray-100 rounded-tl-[1.5rem] rounded-tr-[1.5rem] rounded-br-[1.5rem] p-8 gap-y-20 flex flex-col justify-between">
                   <p class="mb-8 text-base leading-relaxed">
-                    Flovide makes international transfers so easy and affordable. I can send money to my family abroad
+                    Rassurexchange makes international transfers so easy and affordable. I can send money to my family abroad
                     without worrying about high fees
                   </p>
                   <div class="flex items-center gap-4">
@@ -473,7 +473,7 @@
                 <article
                   class="min-w-full md:min-w-[33.3333%] bg-gray-100 rounded-tl-[1.5rem] rounded-tr-[1.5rem] rounded-br-[1.5rem] p-8 gap-y-20 flex flex-col justify-between">
                   <p class="mb-8 text-base leading-relaxed">
-                    The security and speed are what sold me on Flovide. My transactions always feel safe, and transfers
+                    The security and speed are what sold me on Rassurexchange. My transactions always feel safe, and transfers
                     arrive quickly.
                   </p>
                   <div class="flex items-center gap-4">
@@ -492,7 +492,7 @@
                 <article
                   class="min-w-full md:min-w-[33.3333%] bg-gray-100 rounded-tl-[1.5rem] rounded-tr-[1.5rem] rounded-br-[1.5rem] p-8 gap-y-20 flex flex-col justify-between">
                   <p class="mb-8 text-base leading-relaxed">
-                    With Flovide, I can move money around 40+ currencies effortlessly. It’s perfect for someone like me
+                    With Rassurexchange, I can move money around 40+ currencies effortlessly. It’s perfect for someone like me
                     who travels often
                   </p>
                   <div class="flex items-center gap-4">
@@ -512,7 +512,7 @@
                 <article
                   class="min-w-full md:min-w-[33.3333%] bg-gray-100 rounded-tl-[1.5rem] rounded-tr-[1.5rem] rounded-br-[1.5rem] p-8 gap-y-20 flex flex-col justify-between">
                   <p class="mb-8 text-base leading-relaxed">
-                    The customer support team is always responsive and helpful. Flovide truly makes me feel like am on
+                    The customer support team is always responsive and helpful. Rassurexchange truly makes me feel like am on
                     top of the world.
                   </p>
                   <div class="flex items-center gap-4">
@@ -625,7 +625,7 @@
               <h2 class="mt-6 text-xl font-semibold text-gray-900">
                 {{ __('Need to speak with someone?') }}
               </h2>
-           <a href="mailto:support@flovide.com" 
+           <a href="mailto:support@Rassurexchange.com" 
           class="mt-3 inline-flex items-center gap-2 rounded-full bg-gray-900 px-5 py-2 text-white text-sm font-medium hover:bg-gray-800 transition">
             
             {{ __('Contact Support') }}
@@ -642,7 +642,7 @@
               <article class="accordion bg-gray-100 rounded-2xl p-6 shadow-sm">
                 <header class="flex justify-between items-center cursor-pointer">
                   <h3 class="font-semibold text-gray-900 text-base leading-6">
-                    {{ __('How do I create a Flovide account?') }}
+                    {{ __('How do I create a Rassurexchange account?') }}
                   </h3>
                   <button aria-label="Toggle" class="toggle-btn text-gray-900">
                     <svg class="h-6 w-6 plus-icon" fill="none" stroke="currentColor" stroke-width="2"
@@ -657,7 +657,7 @@
                 </header>
                 <div class="accordion-content mt-3 text-gray-900 text-sm leading-relaxed">
                   <p class="list-disc mt-2">
-                    {{ __('Creating a Flovide account is very easy and simple. Just download Flovide mobile app, fill in your details and submit. If you are fully verified, you can immediately start making local and international payments to 190+ countries. However, businesses can create account online or in the app.') }}
+                    {{ __('Creating a Rassurexchange account is very easy and simple. Just download Rassurexchange mobile app, fill in your details and submit. If you are fully verified, you can immediately start making local and international payments to 190+ countries. However, businesses can create account online or in the app.') }}
                   </p>
                 </div>
               </article>
@@ -666,7 +666,7 @@
               <article class="accordion bg-gray-100 rounded-2xl p-6 shadow-sm">
                 <header class="flex justify-between items-center cursor-pointer">
                   <h3 class="font-semibold text-gray-900 text-base leading-6">
-                    {{ __('What security measures does Flovide use to protect my account?') }}
+                    {{ __('What security measures does Rassurexchange use to protect my account?') }}
                   </h3>
                   <button aria-label="Toggle" class="toggle-btn text-gray-900">
                     <svg class="h-6 w-6 plus-icon" fill="none" stroke="currentColor" stroke-width="2"
@@ -680,7 +680,7 @@
                   </button>
                 </header>
                 <div class="accordion-content mt-3 text-gray-900 text-sm leading-relaxed hidden">
-                  {{ __('Flovide uses multi-factor authentication (MFA), encrypted communications, and continuous fraud monitoring to ensure your transactions and account access remain secure.') }}
+                  {{ __('Rassurexchange uses multi-factor authentication (MFA), encrypted communications, and continuous fraud monitoring to ensure your transactions and account access remain secure.') }}
                 </div>
               </article>
 
@@ -688,7 +688,7 @@
               <article class="accordion bg-gray-100 rounded-2xl p-6 shadow-sm">
                 <header class="flex justify-between items-center cursor-pointer">
                   <h3 class="font-semibold text-gray-900 text-base leading-6">
-                    {{ __('Does Flovide hold my money?') }}
+                    {{ __('Does Rassurexchange hold my money?') }}
                   </h3>
                   <button aria-label="Toggle" class="toggle-btn text-gray-900">
                     <svg class="h-6 w-6 plus-icon" fill="none" stroke="currentColor" stroke-width="2"
@@ -702,7 +702,7 @@
                   </button>
                 </header>
                 <div class="accordion-content mt-3 text-gray-900 text-sm leading-relaxed hidden">
-                  {{ __('No. Flovide does not hold customer funds. All funds are immediately remitted to your desired locations.') }}
+                  {{ __('No. Rassurexchange does not hold customer funds. All funds are immediately remitted to your desired locations.') }}
 
                 </div>
               </article>
@@ -711,7 +711,7 @@
               <article class="accordion bg-gray-100 rounded-2xl p-6 shadow-sm">
                 <header class="flex justify-between items-center cursor-pointer">
                   <h3 class="font-semibold text-gray-900 text-base leading-6">
-                    {{ __('How long does it take to send money with Flovide?') }}
+                    {{ __('How long does it take to send money with Rassurexchange?') }}
                   </h3>
                   <button aria-label="Toggle" class="toggle-btn text-gray-900">
                     <svg class="h-6 w-6 plus-icon" fill="none" stroke="currentColor" stroke-width="2"
@@ -725,7 +725,7 @@
                   </button>
                 </header>
                 <div class="accordion-content mt-3 text-gray-900 text-sm leading-relaxed hidden">
-                  {{ __('The time it takes Flovide to deliver your funds depends on the type of transfer that you make. About 98% of our transfers are completed within minutes.') }}
+                  {{ __('The time it takes Rassurexchange to deliver your funds depends on the type of transfer that you make. About 98% of our transfers are completed within minutes.') }}
                 </div>
               </article>
 
@@ -747,7 +747,7 @@
                   </button>
                 </header>
                 <div class="accordion-content mt-3 text-gray-900 text-sm leading-relaxed hidden">
-                  {{ __('Sending money through Flovide is completely free if you are an individual. However, Business pay for transactions depending on their chosen plan.') }}
+                  {{ __('Sending money through Rassurexchange is completely free if you are an individual. However, Business pay for transactions depending on their chosen plan.') }}
                 </div>
               </article>
 
@@ -771,9 +771,9 @@
                 <div class="accordion-content mt-3 text-gray-900 text-sm leading-relaxed hidden">
                   {{ __('You can contact support via:') }}
                   <ul class="list-disc pl-5 mt-2">
-                    <li>{{ __('Live chat in the Flovide app or website (24/7).') }}</li>
+                    <li>{{ __('Live chat in the Rassurexchange app or website (24/7).') }}</li>
                     <li>
-                      {{ __('Email: support@flovide.com (response within 24 hours).') }}
+                      {{ __('Email: support@Rassurexchange.com (response within 24 hours).') }}
                     </li>
                     <li>
                       {{ __('Phone support (check app for your region’s number).') }}

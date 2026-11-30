@@ -51,7 +51,7 @@
       @endif
 
       <div class="rounded-3xl bg-white shadow-[0_30px_70px_-40px_rgba(15,23,42,0.35)] border border-slate-100 overflow-hidden">
-        <div class="px-6 md:px-10 py-8 bg-[#215F9C] text-white border-b border-[#215F9C]/20">
+        <div class="px-6 md:px-10 py-8 bg-[#0888b3] text-white border-b border-[#215F9C]/20">
           <div class="flex items-center justify-between flex-wrap gap-4">
             <div>
               <p class="text-xs uppercase tracking-[0.3em] text-slate-100">Wallet</p>
@@ -200,7 +200,7 @@
               </div>
 
               <div class="flex justify-center my-2">
-                <button class="w-9 h-9 flex items-center justify-center rounded-full bg-blue-600 text-white shadow hover:bg-blue-700 transition swap-btn">
+                <button class="w-9 h-9 flex items-center justify-center rounded-full bg-[#0888b3] text-white shadow hover:bg-blue-700 transition swap-btn">
                   <i class="fas fa-exchange-alt text-sm"></i>
                 </button>
               </div>
@@ -279,9 +279,9 @@
   // For Firebase JS SDK v7.20.0 and later, measurementId is optional
   const firebaseConfig = {
     apiKey: "AIzaSyD3eJnJHIMq1HWO9ZJQWto5wt4aSiLW-2c",
-    authDomain: "flovide-3331b.firebaseapp.com",
-    projectId: "flovide-3331b",
-    storageBucket: "flovide-3331b.firebasestorage.app",
+    authDomain: "Rassurexchange-3331b.firebaseapp.com",
+    projectId: "Rassurexchange-3331b",
+    storageBucket: "Rassurexchange-3331b.firebasestorage.app",
     messagingSenderId: "796614246447",
     appId: "1:796614246447:web:89b781e09fcf87d8f246da",
     measurementId: "G-HE52EMSVDV"

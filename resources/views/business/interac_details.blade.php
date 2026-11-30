@@ -73,7 +73,7 @@
           @else
             <div class="flex justify-between items-center mb-2 text-sm">
               <span class="text-gray-500">Provider processing fee</span>
-              <span class="font-semibold text-green-600">Covered by Flovide</span>
+              <span class="font-semibold text-green-600">Covered by Rassurexchange</span>
             </div>
           @endunless
           <div class="border-t border-dashed border-gray-200 my-2"></div>
@@ -99,7 +99,7 @@
               <div class="w-8 h-8 rounded-full bg-blue-50 border border-blue-100 flex items-center justify-center mb-1.5">
                 <i class="fas fa-paper-plane text-blue-500 text-xs"></i>
               </div>
-              <p class="text-[10px] font-medium text-gray-700 leading-tight">Flovide sends request</p>
+              <p class="text-[10px] font-medium text-gray-700 leading-tight">Rassurexchange sends request</p>
             </div>
             <div class="flex-1 h-px border-t border-dashed border-gray-200 mb-4 mx-1"></div>
             <div class="flex flex-col items-center text-center flex-1">
@@ -200,7 +200,7 @@
             {{-- Validation message --}}
             <p id="emailHint" class="text-xs text-gray-400 mt-2 flex items-center gap-1">
               <i class="fas fa-info-circle"></i>
-              The payer will receive an Interac email from Flovide and approves from their bank app.
+              The payer will receive an Interac email from Rassurexchange and approves from their bank app.
             </p>
           </div>
         </div>
@@ -268,7 +268,7 @@
       @endif
     @else
       <div class="flex items-center justify-between gap-3 bg-blue-50 border border-blue-100 rounded-xl px-4 py-3.5">
-        <span class="text-sm font-bold text-gray-900" id="depositEmailText">payment@flovide.com</span>
+        <span class="text-sm font-bold text-gray-900" id="depositEmailText">payment@Rassurexchange.com</span>
         <button type="button" onclick="copyDepositEmail()" class="text-xs font-semibold text-blue-600 hover:text-blue-700 flex items-center gap-1 shrink-0">
           <i class="fas fa-copy"></i> <span id="copyLabel">Copy</span>
         </button>
@@ -367,7 +367,7 @@
         wrap.classList.remove('border-green-400');
         wrap.classList.add('border-gray-200');
         check.classList.add('hidden');
-        hint.innerHTML = '<i class="fas fa-info-circle"></i> The payer will receive an Interac email from Flovide and approves from their bank app.';
+        hint.innerHTML = '<i class="fas fa-info-circle"></i> The payer will receive an Interac email from Rassurexchange and approves from their bank app.';
         btn.disabled    = true;
         lbl.textContent = 'Enter payer email to continue';
       }
@@ -501,7 +501,7 @@ if (method === 'interac' && (mode === 'autodeposit' || isSwappr)) {
 }
 
 function copyDepositEmail() {
-  const email = isSwappr ? swapprDepositEmail : 'payments@flovide.com';
+  const email = isSwappr ? swapprDepositEmail : 'payments@Rassurexchange.com';
   if (!email) return;
   navigator.clipboard.writeText(email).then(() => {
     const lbl = document.getElementById('copyLabel');

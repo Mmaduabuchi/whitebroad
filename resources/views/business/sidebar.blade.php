@@ -1,12 +1,12 @@
 <!-- Sidebar -->
-<aside aria-label="Sidebar" id="sidebar" class="fixed inset-y-0 left-0 z-30 w-72 bg-[#215F9C] flex flex-col transform -translate-x-full transition-transform duration-300 ease-in-out md:translate-x-0 md:static md:flex-shrink-0 border-r border-sky-100">
+<aside aria-label="Sidebar" id="sidebar" class="fixed inset-y-0 left-0 z-30 w-72 bg-[#0888b3] flex flex-col transform -translate-x-full transition-transform duration-300 ease-in-out md:translate-x-0 md:static md:flex-shrink-0 border-r border-sky-100">
 
 
   <!-- Brand -->
   <div class="flex items-center justify-between py-7 px-6 border-b border-sky-100">
-    <img alt="Flovide logo black text with circular orbit design"
+    <img alt="Rassurexchange logo black text with circular orbit design"
       class="w-[120px] h-[40px] object-contain"
-      height="40" src="../../asserts/dashboard/admin-logo.svg" width="120" />
+      height="40" src="../../asserts/dashboard/admin-logo.png" class="w-30 h-30" />
     <button aria-label="Close sidebar" id="closeSidebarBtn" class="text-slate-700 focus:outline-none md:hidden">
       <i class="fas fa-times text-2xl"></i>
     </button>

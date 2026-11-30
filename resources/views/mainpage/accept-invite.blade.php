@@ -150,8 +150,8 @@
                         {{-- <section class="relative">
                             <section
                                 class="absolute bottom-[-4em] w-full md:w-[45%] flex flex-col md:flex-row gap-2 md:justify-between  md:items-center ">
-                                <p>© Flovide 2025</p>
-                                <p><span><i class="fa-solid fa-envelope"></i></span>info@flovide.com</p>
+                                <p>© Rassurexchange 2025</p>
+                                <p><span><i class="fa-solid fa-envelope"></i></span>info@Rassurexchange.com</p>
                             </section>
                         </section> --}}
                     </section>

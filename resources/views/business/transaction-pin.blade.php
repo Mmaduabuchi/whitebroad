@@ -17,7 +17,7 @@
         <section class="mx-auto max-w-2xl">
             <div class="rounded-3xl bg-white shadow-[0_30px_70px_-40px_rgba(15,23,42,0.35)] border border-slate-100 overflow-hidden">
 
-                <div class="px-6 md:px-10 py-8 bg-[#215F9C] text-white border-b border-sky-200/70">
+                <div class="px-6 md:px-10 py-8 bg-[#0888b3] text-white border-b border-sky-200/70">
                     <div>
                         <p class="text-xs uppercase tracking-[0.3em]">Security</p>
                         <h2 class="mt-2 text-2xl md:text-3xl font-black tracking-tight text-white">Transaction PIN</h2>
@@ -61,7 +61,7 @@
                             <p class="text-xs text-slate-400 mt-1">We ask for your password once to confirm it's really you setting this up.</p>
                         </div>
 
-                        <button type="submit" class="w-full bg-[#215F9C] text-white font-semibold py-3 rounded-xl hover:bg-slate-800 transition">
+                        <button type="submit" class="w-full bg-[#0888b3] text-white font-semibold py-3 rounded-xl hover:bg-slate-800 transition">
                             Set Transaction PIN
                         </button>
                     </form>
@@ -92,11 +92,11 @@
                             </div>
                         </div>
 
-                        <button type="submit" class="w-full bg-[#215F9C] text-white font-semibold py-3 rounded-xl hover:bg-slate-800 transition">
+                        <button type="submit" class="w-full bg-[#0888b3] text-white font-semibold py-3 rounded-xl hover:bg-slate-800 transition">
                             Update Transaction PIN
                         </button>
 
-                        <button type="button" id="forgotPinBtn" class="w-full text-sm text-[#215F9C] font-medium hover:underline">
+                        <button type="button" id="forgotPinBtn" class="w-full text-sm text-[#0888b3] font-medium hover:underline">
                             Forgot your PIN?
                         </button>
                     </form>
@@ -127,7 +127,7 @@
                             </div>
                         </div>
 
-                        <button type="submit" class="w-full bg-[#215F9C] text-white font-semibold py-3 rounded-xl hover:bg-slate-800 transition">
+                        <button type="submit" class="w-full bg-[#0888b3] text-white font-semibold py-3 rounded-xl hover:bg-slate-800 transition">
                             Reset Transaction PIN
                         </button>
 

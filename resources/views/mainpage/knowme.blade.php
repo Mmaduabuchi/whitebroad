@@ -3,24 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Flovide | Employee Verification</title>
+    <title>Rassurexchange | Employee Verification</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
-            --flovide-primary: #071b3b;
-            --flovide-primary-soft: #0e224c;
-            --flovide-secondary: #1ec8b5;
-            --flovide-secondary-soft: #c9f9f1;
-            --flovide-accent: #0f9cf3;
-            --flovide-surface: #f4f7fb;
-            --flovide-panel: #ffffff;
-            --flovide-border: rgba(7, 27, 59, 0.1);
-            --flovide-text: #10213d;
-            --flovide-muted: #64748b;
-            --flovide-success: #18b56d;
-            --flovide-shadow: 0 20px 45px rgba(9, 21, 44, 0.12);
+            --Rassurexchange-primary: #071b3b;
+            --Rassurexchange-primary-soft: #0e224c;
+            --Rassurexchange-secondary: #1ec8b5;
+            --Rassurexchange-secondary-soft: #c9f9f1;
+            --Rassurexchange-accent: #0f9cf3;
+            --Rassurexchange-surface: #f4f7fb;
+            --Rassurexchange-panel: #ffffff;
+            --Rassurexchange-border: rgba(7, 27, 59, 0.1);
+            --Rassurexchange-text: #10213d;
+            --Rassurexchange-muted: #64748b;
+            --Rassurexchange-success: #18b56d;
+            --Rassurexchange-shadow: 0 20px 45px rgba(9, 21, 44, 0.12);
         }
 
         * {
@@ -32,7 +32,7 @@
             min-height: 100%;
             font-family: 'Inter', sans-serif;
             background: linear-gradient(180deg, #eef5ff 0%, #f7f9fc 100%);
-            color: var(--flovide-text);
+            color: var(--Rassurexchange-text);
         }
 
         body {
@@ -47,7 +47,7 @@
             background: rgba(255, 255, 255, 0.7);
             border: 1px solid rgba(255, 255, 255, 0.5);
             border-radius: 28px;
-            box-shadow: var(--flovide-shadow);
+            box-shadow: var(--Rassurexchange-shadow);
             backdrop-filter: blur(8px);
             overflow: hidden;
         }
@@ -59,7 +59,7 @@
             gap: 20px;
             padding: 22px 34px;
             background: rgba(255, 255, 255, 0.92);
-            border-bottom: 1px solid var(--flovide-border);
+            border-bottom: 1px solid var(--Rassurexchange-border);
         }
 
         .brand {
@@ -67,7 +67,7 @@
             align-items: center;
             gap: 12px;
             font-weight: 800;
-            color: var(--flovide-primary);
+            color: var(--Rassurexchange-primary);
             letter-spacing: -0.04em;
             font-size: clamp(1.15rem, 1.5vw, 1.6rem);
         }
@@ -78,7 +78,7 @@
             border-radius: 12px;
             display: grid;
             place-items: center;
-            background: linear-gradient(135deg, var(--flovide-primary) 0%, var(--flovide-accent) 100%);
+            background: linear-gradient(135deg, var(--Rassurexchange-primary) 0%, var(--Rassurexchange-accent) 100%);
             color: white;
             box-shadow: 0 10px 20px rgba(15, 156, 243, 0.18);
             font-size: 1.15rem;
@@ -91,9 +91,9 @@
             gap: 10px;
             padding: 10px 16px;
             border-radius: 999px;
-            background: linear-gradient(135deg, var(--flovide-secondary-soft) 0%, rgba(30, 200, 181, 0.15) 100%);
+            background: linear-gradient(135deg, var(--Rassurexchange-secondary-soft) 0%, rgba(30, 200, 181, 0.15) 100%);
             border: 1px solid rgba(30, 200, 181, 0.25);
-            color: var(--flovide-primary);
+            color: var(--Rassurexchange-primary);
             font-size: 0.8rem;
             font-weight: 700;
             letter-spacing: 0.04em;
@@ -103,7 +103,7 @@
         .verification-pill .dot {
             width: 10px;
             height: 10px;
-            background: var(--flovide-success);
+            background: var(--Rassurexchange-success);
             border-radius: 50%;
             box-shadow: 0 0 0 5px rgba(24, 181, 109, 0.18);
         }
@@ -119,8 +119,8 @@
         .verification-card {
             display: grid;
             grid-template-columns: 300px 1fr;
-            background: var(--flovide-panel);
-            border: 1px solid var(--flovide-border);
+            background: var(--Rassurexchange-panel);
+            border: 1px solid var(--Rassurexchange-border);
             border-radius: 26px;
             overflow: hidden;
             box-shadow: 0 14px 30px rgba(9, 21, 44, 0.06);
@@ -216,7 +216,7 @@
             width: 8px;
             height: 8px;
             border-radius: 50%;
-            background: var(--flovide-secondary);
+            background: var(--Rassurexchange-secondary);
             box-shadow: 0 0 0 4px rgba(30,200,181,0.18);
         } */
 
@@ -238,7 +238,7 @@
             font-size: 0.78rem;
             font-weight: 700;
             letter-spacing: 0.14em;
-            color: var(--flovide-muted);
+            color: var(--Rassurexchange-muted);
             text-transform: uppercase;
         }
 
@@ -246,7 +246,7 @@
             margin: 0;
             font-size: clamp(1.7rem, 2vw, 2.4rem);
             letter-spacing: -0.06em;
-            color: var(--flovide-primary);
+            color: var(--Rassurexchange-primary);
         }
 
         .verified-note {
@@ -257,7 +257,7 @@
             border-radius: 12px;
             background: rgba(24, 181, 109, 0.08);
             border: 1px solid rgba(24, 181, 109, 0.15);
-            color: var(--flovide-success);
+            color: var(--Rassurexchange-success);
             font-weight: 700;
             font-size: 0.8rem;
         }
@@ -271,7 +271,7 @@
 
         .detail-item {
             background: rgba(255, 255, 255, 0.8);
-            border: 1px solid var(--flovide-border);
+            border: 1px solid var(--Rassurexchange-border);
             border-radius: 16px;
             padding: 16px 18px;
             min-height: 104px;
@@ -280,7 +280,7 @@
         .detail-label {
             display: block;
             margin-bottom: 8px;
-            color: var(--flovide-muted);
+            color: var(--Rassurexchange-muted);
             font-size: 0.75rem;
             font-weight: 700;
             letter-spacing: 0.08em;
@@ -289,7 +289,7 @@
 
         .detail-value {
             display: block;
-            color: var(--flovide-text);
+            color: var(--Rassurexchange-text);
             font-size: 1.05rem;
             font-weight: 700;
             letter-spacing: -0.03em;
@@ -297,12 +297,12 @@
         }
 
         .detail-value.email {
-            color: var(--flovide-primary-soft);
+            color: var(--Rassurexchange-primary-soft);
             word-break: break-word;
         }
 
         /* .detail-value.status {
-            color: var(--flovide-success);
+            color: var(--Rassurexchange-success);
         } */
 
         .footer {
@@ -312,13 +312,13 @@
             gap: 16px;
             margin-top: 26px;
             padding-top: 20px;
-            border-top: 1px solid var(--flovide-border);
-            color: var(--flovide-muted);
+            border-top: 1px solid var(--Rassurexchange-border);
+            color: var(--Rassurexchange-muted);
             font-size: 0.82rem;
         }
 
         .footer strong {
-            color: var(--flovide-primary);
+            color: var(--Rassurexchange-primary);
         }
 
         @media (max-width: 820px) {
@@ -425,8 +425,8 @@
 
     <div class="page-shell">
         <header class="topbar">
-            <div class="brand" aria-label="Flovide logo and brand name">
-                <img src="{{asset('../asserts/homepage/Logo.png')}}" alt="Logo" />
+            <div class="brand" aria-label="Rassurexchange logo and brand name">
+                <img src="{{asset('../asserts/homepage/Logo.png')}}" alt="Logo" class="w-20 h-20" />
             </div>
 
             <div class="verification-pill" aria-label="Employee verification status">
@@ -502,7 +502,7 @@
                     </div>
 
                     <footer class="footer">
-                        <span><strong>Flovide</strong> Security Verification</span>
+                        <span><strong>Rassurexchange</strong> Security Verification</span>
                         <span>Scan Date: {{ date('d M Y') }}</span>
                     </footer>
                 </section>

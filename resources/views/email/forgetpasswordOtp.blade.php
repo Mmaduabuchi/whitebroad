@@ -51,11 +51,11 @@
 
         <h3>Dear {{ $user->business_name }}!,</h3>
         <h3>Your (OTP): {{ $forget_verification_otp }} </h3>
-        <p>Thank you for choosing Flovide.
+        <p>Thank you for choosing Rassurexchange.
         </p>
         <p>Best Regards,
         </p>
-        <p>Flovide</p>
+        <p>Rassurexchange</p>
 
 
         <!-- Social Media Icons -->

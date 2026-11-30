@@ -36,7 +36,7 @@
             <section class="md:hidden px-4 py-3 border border-[#1E5186] rounded-2xl shadow-md">
                 <div class="flex justify-between items-center w-full">
                     <div>
-                        <img src="../asserts/mobileLogo.svg" alt="Flovide Logo" class="h-8">
+                        <img src="../asserts/mobileLogo.svg" alt="Rassurexchange Logo" class="h-8">
                     </div>
                     <div id="openSidebarBtn">
                         <img src="../asserts/menu-icon.svg" alt="Menu Icon" class="h-6">
@@ -150,7 +150,7 @@
                 <div class="bg-white rounded-2xl p-6 shadow-sm order-2 md:order-1">
                     <img src="../asserts/customerCare.png" class="rounded-xl mb-4" alt="">
                     <h4 class="font-semibold mb-2">Need to speak with someone?</h4>
-                                <a href="mailto:support@flovide.com" 
+                                <a href="mailto:support@Rassurexchange.com" 
               class="mt-3 inline-flex items-center gap-2 rounded-full bg-gray-900 px-5 py-2 text-white text-sm font-medium hover:bg-gray-800 transition">
                 
                 {{ __('Contact Support') }}
@@ -164,7 +164,7 @@
                 <!-- FAQ List -->
                 <div class="md:col-span-2 space-y-3 order-1 md:order-2">
                     <div class="bg-white rounded-xl p-4 flex justify-between items-center">
-                        <p class="font-medium">How do I create a Flovide account?</p>
+                        <p class="font-medium">How do I create a Rassurexchange account?</p>
                         <span class="text-xl">×</span>
                     </div>
 
@@ -184,7 +184,7 @@
                     </div>
 
                     <div class="bg-white rounded-xl p-4 flex justify-between items-center">
-                        <p class="font-medium">Is my money safe with Flovide?</p>
+                        <p class="font-medium">Is my money safe with Rassurexchange?</p>
                         <span class="text-xl">+</span>
                     </div>
 

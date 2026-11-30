@@ -4,7 +4,8 @@
     <section class="text-white relative top-10 md:hidden border border-[#1E5186] shadow-2xl mx-2 rounded-2xl p-2">
       <section class="flex justify-between items-center w-full">
         <div>
-          <img src="{{asset('../asserts/mobileLogo.svg')}}" alt="" />
+          {{-- <img src="{{asset('../asserts/mobileLogo.svg')}}" alt="" /> --}}
+          <img src="{{asset('../asserts/mobileLogo.png')}}" alt="" />
         </div>
         <div id="openSidebarBtn">
           <img src="{{asset('../asserts/menu-icon.svg')}}" alt="" />

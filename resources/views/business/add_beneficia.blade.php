@@ -92,12 +92,12 @@
             </div>
 
             <p class="text-xs sm:text-sm text-red-700 leading-5">
-                Your Flovide business account is currently locked.
+                Your Rassurexchange business account is currently locked.
                 Transactions and certain account actions are temporarily restricted.
             </p>
 
             <p class="mt-2 text-xs text-red-600/80">
-                Please contact Flovide Support if you believe this was done in error.
+                Please contact Rassurexchange Support if you believe this was done in error.
             </p>
         </div>
 
@@ -106,7 +106,7 @@
 
 <section class="mx-auto max-w-5xl">
   <div class="rounded-3xl bg-white shadow-[0_30px_70px_-40px_rgba(15,23,42,0.35)] border border-slate-100 overflow-hidden">
-    <div class="px-6 md:px-10 py-8 bg-[#215F9C] text-white border-b border-sky-200/70">
+    <div class="px-6 md:px-10 py-8 bg-[#0888b3] text-white border-b border-sky-200/70">
     <div class="flex items-center justify-between flex-wrap gap-4">
         <div>
         <p class="text-xs uppercase tracking-[0.3em]">Payout Accounts</p>
@@ -270,7 +270,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       <!-- Actions -->
       <div class="flex flex-col sm:flex-row gap-3 pt-4 border-t">
-        <button type="submit" class="flex-1 bg-[#215F9C] text-white font-semibold py-3 rounded-xl hover:bg-slate-800 transition">
+        <button type="submit" class="flex-1 bg-[#0888b3] text-white font-semibold py-3 rounded-xl hover:bg-slate-800 transition">
           Create Beneficiary
         </button>
         <a href="{{ route('beneficias') }}" class="flex-1 border py-3 rounded-xl text-center hover:bg-slate-50 transition">

@@ -61,7 +61,7 @@
 
         <h1>You've Been Invited! 🎉</h1>
         <h3>Hello,</h3>
-        <p><strong>{{ $ownerName }}</strong> has invited you to join their team on <strong>Flovide</strong>.</p>
+        <p><strong>{{ $ownerName }}</strong> has invited you to join their team on <strong>Rassurexchange</strong>.</p>
         <p>Click the button below to accept the invitation and get started:</p>
 
         <a href="{{ $url }}" class="btn">Accept Invitation</a>
@@ -70,7 +70,7 @@
         <p><a href="{{ $url }}">{{ $url }}</a></p>
 
         <p>Best Regards,</p>
-        <p>The Flovide Team</p>
+        <p>The Rassurexchange Team</p>
 
         <!-- Social Media Icons -->
         <div class="social-icons">

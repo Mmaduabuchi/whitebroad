@@ -29,7 +29,7 @@
             <section class="md:hidden px-4 py-3 border border-[#1E5186] rounded-2xl shadow-md">
                 <div class="flex justify-between items-center w-full">
                     <div>
-                        <img src="../asserts/mobileLogo.svg" alt="Flovide Logo" class="h-8">
+                        <img src="../asserts/mobileLogo.svg" alt="Rassurexchange Logo" class="h-8">
                     </div>
                     <div id="openSidebarBtn">
                         <img src="../asserts/menu-icon.svg" alt="Menu Icon" class="h-6">
@@ -78,7 +78,7 @@
 
     <!-- Content -->
     <p class="max-w-3xl text-gray-600 leading-relaxed text-base md:text-lg mb-10">
-        At Flovide, we are carefully assembling in-depth case studies, project timelines,
+        At Rassurexchange, we are carefully assembling in-depth case studies, project timelines,
         and verified success stories from our initiatives across world.
         <br class="hidden sm:block">
         This page will be updated shortly with transparent insights, measurable outcomes,

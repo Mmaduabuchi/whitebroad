@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Flovide API Documentation</title>
+  <title>Rassurexchange API Documentation</title>
   
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -49,7 +49,7 @@
         <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
         <div class="flex items-center gap-10">
             <a href="{{ route('personal') }}" class="flex items-center gap-2">
-            <img src="{{ asset('../asserts/homepage/Logo.png') }}" alt="Logo" />
+            <img src="{{ asset('../asserts/homepage/Logo.png') }}" alt="Logo" class="w-20 h-20" />
             </a>
             <div class="hidden md:flex items-center gap-6 text-sm font-medium text-[#5b6070]">
             <a href="#overview" class="hover:text-black transition">Overview</a>
@@ -178,7 +178,7 @@
           </button>
         </div>
         <div class="p-6 overflow-x-auto hide-scrollbar">
-          <pre id="quick-start-code" class="text-[#f4a261] text-sm leading-6">curl -X GET "https://flovide.com/api/v1/balances" ^
+          <pre id="quick-start-code" class="text-[#f4a261] text-sm leading-6">curl -X GET "https://Rassurexchange.com/api/v1/balances" ^
   -H "Accept: application/json" ^
   -H "X-Public-Key: pk_live_xxxxxxxxxxxxxxxxx" ^
   -H "X-Secret-Key: sk_live_xxxxxxxxxxxxxxxxx"</pre>
@@ -215,7 +215,7 @@
                 <section id="auth" class="mb-20">
                     <h2 class="text-3xl font-bold text-slate-900 mb-6">Authentication</h2>
                     <p class="text-slate-600 mb-6 leading-relaxed">
-                        The Flovide API uses your Public Key and Secret Key to authenticate requests. Include both keys in the request headers.
+                        The Rassurexchange API uses your Public Key and Secret Key to authenticate requests. Include both keys in the request headers.
                         Your public key identifies your account, while your secret key authorizes access.
                     </p>
 
@@ -340,7 +340,7 @@
                                     <summary class="cursor-pointer font-semibold text-slate-800">Body Parameters</summary>
                                     <div class="mt-4 space-y-3">
                                         <div class="flex justify-between"><div><span class="font-mono text-sm font-semibold">currency</span></div><span class="text-xs text-red-500 font-semibold uppercase">Required</span></div>
-                                        <div class="flex justify-between"><div><span class="font-mono text-sm font-semibold">bank_code</span><p class="mt-1 text-xs text-slate-500">Use the Flovide bank code. The provider-specific code is resolved internally.</p></div><span class="text-xs text-red-500 font-semibold uppercase">Required</span></div>
+                                        <div class="flex justify-between"><div><span class="font-mono text-sm font-semibold">bank_code</span><p class="mt-1 text-xs text-slate-500">Use the Rassurexchange bank code. The provider-specific code is resolved internally.</p></div><span class="text-xs text-red-500 font-semibold uppercase">Required</span></div>
                                         <div class="flex justify-between"><div><span class="font-mono text-sm font-semibold">account_number</span></div><span class="text-xs text-red-500 font-semibold uppercase">Required</span></div>
                                     </div>
                                 </details>
@@ -536,7 +536,7 @@
                                 <code class="text-sm font-semibold text-slate-700 bg-slate-50 px-2 py-1 rounded">/api/v1/swap</code>
                             </div>
                             <h3 class="text-xl font-bold mb-3">Swap between business balances</h3>
-                            <p class="text-slate-600 mb-6">Converts funds from one of your business currency balances to another using Flovide's configured exchange rate. Both currency balances must exist in the active API environment. The test endpoint is <code>/api/test/v1/swap</code>.</p>
+                            <p class="text-slate-600 mb-6">Converts funds from one of your business currency balances to another using Rassurexchange's configured exchange rate. Both currency balances must exist in the active API environment. The test endpoint is <code>/api/test/v1/swap</code>.</p>
 
                             <details class="mb-6 rounded-xl border border-slate-200 bg-slate-50 p-4" open>
                                 <summary class="cursor-pointer font-semibold text-slate-800">Request Body</summary>
@@ -567,7 +567,7 @@
                                     <code class="text-sm font-semibold text-slate-700 bg-slate-50 px-2 py-1 rounded">/api/v1/collections/interac</code>
                                 </div>
                                 <h3 class="text-xl font-bold mb-3">Interac collection (top-up)</h3>
-                                <p class="text-slate-600 mb-6">Create a Flovide CAD collection with one API request. Flovide returns the payment instructions and credits the matching CAD wallet after the payment is confirmed. Track the final result with your collection webhook.</p>
+                                <p class="text-slate-600 mb-6">Create a Rassurexchange CAD collection with one API request. Rassurexchange returns the payment instructions and credits the matching CAD wallet after the payment is confirmed. Track the final result with your collection webhook.</p>
 
                                 <details class="mb-6 rounded-xl border border-slate-200 bg-slate-50 p-4" open>
                                     <summary class="cursor-pointer font-semibold text-slate-800">Body Parameters</summary>
@@ -669,7 +669,7 @@
                 <section id="webhooks" class="mb-20">
                     <h2 class="text-3xl font-bold text-slate-900 mb-6">Webhooks</h2>
                     <p class="text-slate-600 mb-6 leading-relaxed">
-                        Flovide sends a signed webhook to the configured Collection URL or Payout URL when an API transaction is created and whenever its status changes.
+                        Rassurexchange sends a signed webhook to the configured Collection URL or Payout URL when an API transaction is created and whenever its status changes.
                         Configure separate live and test endpoints from the Webhooks settings panel. Status changes such as pending, processing, successful, or failed are reported as separate events.
                     </p>
 
@@ -682,7 +682,7 @@
                             </div>
                             <div class="ml-3">
                                 <p class="text-sm text-amber-700">
-                                    Always verify the <code>X-Flovide-Signature</code> header before trusting a webhook payload. Never process a webhook you haven't verified.
+                                    Always verify the <code>X-Rassurexchange-Signature</code> header before trusting a webhook payload. Never process a webhook you haven't verified.
                                 </p>
                             </div>
                         </div>
@@ -768,11 +768,11 @@
                         </div>
                     </div>
                     <p class="text-slate-600 mb-10">
-                        For a collection, <code>payer_email</code> is the payer's email address when supplied with the collection request. It is separate from <code>customer_id</code>, which is an optional Flovide customer identifier and may be <code>null</code>. <code>transaction_amount</code> is the gross amount and <code>transaction_amount_without_fee</code> is the amount after the Flovide fee. Collection payloads do not include a <code>recipient</code> object. Subsequent status changes are delivered as separate events, such as <code>transaction.success</code> or <code>transaction.failed</code>.
+                        For a collection, <code>payer_email</code> is the payer's email address when supplied with the collection request. It is separate from <code>customer_id</code>, which is an optional Rassurexchange customer identifier and may be <code>null</code>. <code>transaction_amount</code> is the gross amount and <code>transaction_amount_without_fee</code> is the amount after the Rassurexchange fee. Collection payloads do not include a <code>recipient</code> object. Subsequent status changes are delivered as separate events, such as <code>transaction.success</code> or <code>transaction.failed</code>.
                     </p>
 
                     <h3 class="text-lg font-bold text-slate-900 mb-4">Acknowledge a webhook</h3>
-                    <p class="text-slate-600 mb-4">After verifying and handling the request, respond with an HTTP <code>2xx</code> status. The response body may be JSON; Flovide records the HTTP status and response for delivery logs.</p>
+                    <p class="text-slate-600 mb-4">After verifying and handling the request, respond with an HTTP <code>2xx</code> status. The response body may be JSON; Rassurexchange records the HTTP status and response for delivery logs.</p>
                     <div class="mb-10 bg-slate-900 rounded-xl overflow-hidden">
                         <div class="px-4 py-3 text-xs font-bold text-white border-b border-slate-800">Example collection endpoint response</div>
                         <div class="p-6 overflow-x-auto hide-scrollbar">
@@ -797,15 +797,15 @@ Content-Type: application/json
                             </thead>
                             <tbody class="divide-y divide-slate-200">
                                 <tr>
-                                    <td class="px-6 py-4 font-mono text-sm text-indigo-600">X-Flovide-Signature</td>
+                                    <td class="px-6 py-4 font-mono text-sm text-indigo-600">X-Rassurexchange-Signature</td>
                                     <td class="px-6 py-4 text-sm text-slate-600">HMAC-SHA256 hex digest of the raw request body, signed with your webhook <code>secret_key</code>.</td>
                                 </tr>
                                 <tr>
-                                    <td class="px-6 py-4 font-mono text-sm text-indigo-600">X-Flovide-Event</td>
+                                    <td class="px-6 py-4 font-mono text-sm text-indigo-600">X-Rassurexchange-Event</td>
                                     <td class="px-6 py-4 text-sm text-slate-600">The event type, matching the <code>event</code> field in the body (e.g. <code>payout.created</code>).</td>
                                 </tr>
                                 <tr>
-                                    <td class="px-6 py-4 font-mono text-sm text-indigo-600">X-Flovide-Event-Id</td>
+                                    <td class="px-6 py-4 font-mono text-sm text-indigo-600">X-Rassurexchange-Event-Id</td>
                                     <td class="px-6 py-4 text-sm text-slate-600">Unique ID for this event; use it to prevent processing duplicate deliveries.</td>
                                 </tr>
                             </tbody>

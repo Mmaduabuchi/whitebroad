@@ -96,7 +96,7 @@
         <div class="badge">New {{ ucfirst($type) }} Registration</div>
 
         <h1>A new {{ $type }} account was just created 🎉</h1>
-        <p>Here are the details of the new registration on Flovide:</p>
+        <p>Here are the details of the new registration on Rassurexchange:</p>
 
         <div class="details-card">
             <div class="details-row">

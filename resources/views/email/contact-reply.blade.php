@@ -62,7 +62,7 @@
     <h2>Hello {{ $firstName }},</h2>
 
     <p>
-        Thank you for contacting <strong>Flovide</strong>.
+        Thank you for contacting <strong>Rassurexchange</strong>.
     </p>
 
     <p>
@@ -79,11 +79,11 @@
 
     <p>
         <strong>Kind Regards,</strong><br>
-        <strong>The Flovide Team</strong>
+        <strong>The Rassurexchange Team</strong>
     </p>
 
     <p class="footer">
-        Thank you for choosing Flovide.
+        Thank you for choosing Rassurexchange.
     </p>
 
     <div class="social-icons">
